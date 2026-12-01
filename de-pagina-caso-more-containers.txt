@@ -1,0 +1,203 @@
+<div class="de-site">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0D}
+a{color:#FFFFFF}a:hover{color:#D8C8FF}
+input,select,textarea,button{font-family:inherit}
+@keyframes de-girar{to{transform:rotate(360deg)}}
+@keyframes de-latir{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.12);opacity:.8}}
+.de-gas{animation:de-girar 28s linear infinite}
+.de-gas-2{animation:de-latir 9s ease-in-out infinite}
+.de-card{transition:background-color .35s ease,color .35s ease,transform .35s ease}
+.de-card:hover{background-color:#0B0B0D !important;color:#FFFFFF;transform:translateY(-4px)}
+.de-card > *{position:relative;z-index:1}
+.de-card > .de-glow{position:absolute;z-index:0;transition:opacity .45s ease}
+.de-card:hover .de-glow{opacity:.55 !important}
+.de-card:hover p,.de-card:hover span{color:#A1A1AA !important}
+.de-faq summary{list-style:none;cursor:pointer}
+.de-faq summary::-webkit-details-marker{display:none}
+.de-faq .de-faq-ico{transition:transform .3s ease;flex:0 0 auto}
+.de-faq[open] .de-faq-ico{transform:rotate(45deg)}
+.de-link-dark{color:#0B0B0D !important}
+.de-link-dark:hover{color:#6D28D9 !important}
+.de-menu-btn{display:none}
+.de-menu-panel a{display:flex;align-items:center;min-height:56px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#FFFFFF;font-size:20px;font-weight:500}
+@media (min-width: 641px){.de-menu-panel{display:none !important}}
+@media (prefers-reduced-motion: reduce){.de-gas,.de-gas-2{animation:none !important}.de-card{transition:none}.de-card:hover{transform:none}}
+@media (max-width: 640px){
+header,section > div,footer > div{padding-left:20px !important;padding-right:20px !important}
+header{padding-top:18px !important;padding-bottom:18px !important}
+nav[aria-label="Principal"]{display:none !important}
+.de-menu-btn{display:inline-flex !important}
+section > div{padding-top:64px !important;padding-bottom:64px !important}
+section.de-hero > div{padding-top:24px !important;padding-bottom:56px !important}
+.de-hero-ctas a{flex:1 1 100%;justify-content:center}
+.de-card{min-height:0 !important;padding:24px !important}
+form{grid-template-columns:minmax(0,1fr) !important;padding:22px !important}
+form label,form fieldset{grid-column:1 / -1 !important}
+.de-cta-band{padding:36px 24px !important;border-radius:24px !important}
+}
+</style>
+<style>
+/* Aislamiento del diseño frente a los estilos del tema */
+body.page-template-elementor_canvas{margin:0;background:#0B0B0D;cursor:auto}
+body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-preloader,.clb-popup,.ohio-to-top){display:none !important}
+.de-site{-webkit-font-smoothing:antialiased;line-height:1.5}
+.de-site *,.de-site *::before,.de-site *::after{box-sizing:border-box}
+.de-site :is(h1,h2,h3,h4,p,li,span,label,legend,blockquote,figcaption,small,summary,dt,dd){font-family:inherit;color:inherit;text-transform:none}
+.de-site :is(h1,h2,h3,h4){font-weight:600}
+.de-site a{text-decoration:none}
+.de-site img{max-width:100%;height:auto}
+.de-site button,.de-site input,.de-site select,.de-site textarea{font-family:inherit;letter-spacing:normal;text-transform:none;box-shadow:none}
+.de-site input::placeholder,.de-site textarea::placeholder{color:#71717A;opacity:1}
+.de-site ul,.de-site ol{margin-left:0}
+.de-site .de-menu-panel[hidden]{display:none !important}
+.de-site [hidden]{display:none !important}
+.de-site .de-chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:transparent;color:#D4D4D8;font-size:15px;font-weight:500;cursor:pointer}
+.de-site .de-chip[aria-pressed="true"]{border-color:#C9A2FF;background:rgba(201,162,255,0.18);color:#FFFFFF;font-weight:600}
+.de-site .de-filter{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #D4D4D8;background:#FFFFFF;color:#0B0B0D;font-size:15px;font-weight:500;cursor:pointer}
+.de-site .de-filter[aria-pressed="true"]{border-color:#0B0B0D;background:#0B0B0D;color:#FFFFFF;font-weight:600}
+.de-site .de-form-msg{grid-column:1 / -1;margin:0;font-size:15px;text-align:center}
+.de-site .de-form-msg.ok{color:#86EFAC}.de-site .de-form-msg.err{color:#FCA5A5}
+.de-site :focus-visible{outline:2px solid #C9A2FF;outline-offset:3px}
+
+/* Ajustes móviles (dic 2026) */
+@keyframes de-orbita{to{transform:rotate(360deg)}}
+.de-site #de-orb{animation:de-orbita 48s linear infinite}
+@media (prefers-reduced-motion: reduce){.de-site #de-orb{animation:none}}
+@media (max-width: 640px){
+.de-site #inicio{position:relative}
+.de-site #inicio > div:first-child{position:relative;z-index:1;min-height:calc(100svh - 144px)}
+.de-site #inicio > div:first-child > p:first-child{white-space:nowrap;font-size:11.5px !important;letter-spacing:0 !important;padding:7px 12px !important;gap:8px !important}
+.de-site #inicio > div:first-child > div:last-child{margin-top:auto;padding-top:24px !important}
+.de-site #inicio > div:nth-child(2){position:absolute !important;left:0;right:0;top:170px;height:min(520px,72svh);display:flex !important;align-items:center;justify-content:center;z-index:0;pointer-events:none;opacity:.85}
+.de-site #inicio > div:nth-child(2) > div:nth-of-type(1){max-width:420px !important}
+.de-site #inicio > div:nth-child(2) > div:nth-of-type(2){display:none !important}
+.de-site #inicio > div:last-child{position:relative;z-index:1}
+.de-site #inicio > div:first-child > p:nth-of-type(2){text-shadow:0 1px 12px rgba(11,11,13,.9)}
+}
+@media (max-width: 640px), (hover: none){
+.de-site .de-card:hover{background-color:#F4F4F5 !important;color:inherit;transform:none}
+.de-site .de-card:hover .de-glow{opacity:0 !important}
+.de-site .de-card:hover .de-icon{background-color:#0B0B0D !important;color:#FFFFFF !important}
+.de-site .de-card:hover p,.de-site .de-card:hover span{color:#52525B !important}
+.de-site .de-card:hover li{background-color:#FFFFFF !important;border-color:#E4E4E7 !important}
+}
+</style>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #0B0B0D; background: #FFFFFF; width: 100%; overflow: hidden">
+
+  <section class="de-hero" style="position: relative; overflow: hidden; background: #0B0B0D; color: #FFFFFF; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 240px)">
+    <div aria-hidden="true" style="position: absolute; right: -100px; top: 0px; width: 520px; height: 520px; pointer-events: none"><div class="de-gas" style="position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(80px); opacity: 0.45"></div><div class="de-gas-2" style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 70%); filter: blur(30px)"></div></div>
+    <div style="position: relative"><header style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+      <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF" aria-label="Digital Energy, ir al inicio"><img src="https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png" alt="Digital Energy" width="123" height="30" style="display: block; height: 30px; width: auto"></a>
+      <button type="button" class="de-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="de-menu-panel" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.22); background: transparent; color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+        <span class="de-ico-close" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></span>
+        <span class="de-ico-open"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16"></path><path d="M4 16h16"></path></svg></span>
+      </button>
+      <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px">
+        <a href="/#servicios" style="text-decoration: none; color: #D4D4D8">Servicios</a>
+        <a href="/casos/" aria-current="page" style="text-decoration: none; color: #FFFFFF">Casos</a>
+        <a href="/#proceso" style="text-decoration: none; color: #D4D4D8">Cómo trabajamos</a>
+        <a href="/contacto/" style="text-decoration: none; color: #D4D4D8">Contacto</a>
+        <a href="/contacto/" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; font-weight: 600">Agenda una reunión</a>
+      </nav>
+      <nav id="de-menu-panel" hidden class="de-menu-panel" aria-label="Menú móvil" style="flex: 1 1 100%; display: flex; flex-direction: column; padding: 8px 0 20px">
+          <a href="/">Inicio</a>
+          <a href="/#servicios">Servicios</a>
+          <a href="/casos/">Casos</a>
+          <a href="/contacto/">Contacto</a>
+          <a href="/contacto/" style="margin-top: 20px; justify-content: center; border: 0; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; font-size: 16px; font-weight: 600">Agenda una reunión</a>
+        </nav>
+    </header></div>
+    <div style="position: relative; max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 40px 32px 100px; display: flex; flex-direction: column; gap: 26px">
+      <nav aria-label="Ruta de navegación"><ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px"><li><a href="/" style="color: #A1A1AA; text-decoration: none">Inicio</a></li><li aria-hidden="true" style="color: #52525B">/</li><li><a href="/casos/" style="color: #A1A1AA; text-decoration: none">Casos de éxito</a></li><li aria-hidden="true" style="color: #52525B">/</li><li aria-current="page" style="color: #FFFFFF">More Containers</li></ol></nav>
+      <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.04em; color: #D4D4D8">BRANDING + DISEÑO WEB · 2026</p>
+      <h1 style="margin: 0; max-width: 1000px; font-size: clamp(40px, 5.6vw, 80px); line-height: 1; font-weight: 600; letter-spacing: -0.045em">More Containers: <span style="background: linear-gradient(90deg, #FF8FC7, #C9A2FF 45%, #8FD3FF); -webkit-background-clip: text; background-clip: text; color: transparent">una marca sólida para mover contenedores en toda América.</span></h1>
+      <p style="margin: 0; max-width: 640px; font-size: 20px; line-height: 1.5; color: #A1A1AA">Identidad visual, manual de marca y sitio web para una empresa de contenedores marítimos con presencia en toda América.</p>
+    </div>
+  </section>
+
+
+  <section aria-label="Detalle del proyecto" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 96px 32px 110px; display: flex; flex-direction: column; gap: 40px">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+        <img loading="lazy" decoding="async" src="{{IMG:de-more-web.webp}}" srcset="{{SRCSET:de-more-web.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Sitio web de More Containers en escritorio y celular" style="grid-column: 1 / -1; display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px">
+        <img loading="lazy" decoding="async" src="{{IMG:de-more-aplicaciones.webp}}" srcset="{{SRCSET:de-more-aplicaciones.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Aplicaciones de la marca More Containers en gorros, vasos, bolsas, uniformes y papelería" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px">
+        <img loading="lazy" decoding="async" src="{{IMG:de-more-web-productos.webp}}" srcset="{{SRCSET:de-more-web-productos.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Sección de productos del sitio de More Containers" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px">
+        <img loading="lazy" decoding="async" src="{{IMG:de-more-construccion.webp}}" srcset="{{SRCSET:de-more-construccion.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Construcción del logotipo de More Containers sobre grilla" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px">
+        <img loading="lazy" decoding="async" src="{{IMG:de-more-tipografia.webp}}" srcset="{{SRCSET:de-more-tipografia.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Catálogo tipográfico de More Containers" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 24px">
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 40px; padding: 8px 0">
+        <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">El desafío</h3><p style="margin: 0; font-size: 18px; line-height: 1.55">Una empresa que compra, arrienda y mueve contenedores marítimos en distintos países de América necesitaba una marca a la altura de su operación: fuerte, confiable y fácil de reconocer en un rubro industrial.</p></div>
+        <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Lo que hicimos</h3><p style="margin: 0; font-size: 18px; line-height: 1.55">Creamos una identidad con la solidez como eje: tipografías robustas y pesadas, siempre acompañadas de un isologo de contenedor marítimo que sitúa la marca en su rubro, sobre una grilla de proporciones precisas. La completamos con una paleta de dorados y negros, un sistema tipográfico y aplicaciones en uniformes, papelería y merchandising. Después la llevamos a su sitio web: una experiencia oscura y dorada que presenta productos, leasing y presencia regional, y lleva al visitante a cotizar o hablar con un asesor.</p></div>
+        <div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px"><h3 style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">El resultado</h3><p style="margin: 0; font-size: 18px; line-height: 1.55">Una marca industrial con carácter, coherente desde el uniforme hasta el sitio web, que comunica respaldo y alcance regional.</p></div>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+        <div style="padding: 28px; border-radius: 20px; background: #F4F4F5; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em">8</p><p style="margin: 0; font-size: 15px; color: #52525B">páginas de manual de normas gráficas</p></div><div style="padding: 28px; border-radius: 20px; background: #F4F4F5; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em">5</p><p style="margin: 0; font-size: 15px; color: #52525B">colores primarios entre dorados y negros</p></div><div style="padding: 28px; border-radius: 20px; background: #F4F4F5; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em">3</p><p style="margin: 0; font-size: 15px; color: #52525B">familias tipográficas en el sistema</p></div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 16px; padding-top: 40px; border-top: 1px solid #E4E4E7">
+        <h2 style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Servicios de este proyecto</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="/branding/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid #D4D4D8; color: #0B0B0D; text-decoration: none; font-size: 15px; font-weight: 500">Branding y dirección de arte <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a><a href="/diseno-web/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid #D4D4D8; color: #0B0B0D; text-decoration: none; font-size: 15px; font-weight: 500">Diseño web y apps <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="otros-titulo" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 0 32px 110px; display: flex; flex-direction: column; gap: 28px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px">
+        <h2 id="otros-titulo" style="margin: 0; font-size: 28px; font-weight: 600; letter-spacing: -0.02em">Otros casos de éxito</h2>
+        <a class="de-link-dark" href="/casos/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600">Ver todos <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px"><a class="de-card" href="/casos/latam-investments/" style="display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 24px; background: #F4F4F5; color: #0B0B0D; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">LATAM Investments</span><span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2">Una marca que proyecta crecimiento y confianza.</span><span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 600">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span></a><a class="de-card" href="/casos/plataforma-eva/" style="display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 24px; background: #F4F4F5; color: #0B0B0D; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Plataforma EVA</span><span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2">De la complejidad a la gestión.</span><span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 600">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span></a><a class="de-card" href="/casos/mandala-films/" style="display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 24px; background: #F4F4F5; color: #0B0B0D; text-decoration: none"><span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Mandala Films</span><span style="font-size: 22px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2">Una productora que se ve tan bien como filma.</span><span style="display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; font-weight: 600">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></span></a></div>
+    </div>
+  </section>
+
+  <section aria-label="Agenda una reunión" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 0 32px 110px">
+      <div class="de-cta-band" style="position: relative; overflow: hidden; border-radius: 32px; background: #0B0B0D; color: #FFFFFF; padding: 72px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+        <div aria-hidden="true" style="position: absolute; right: -80px; top: -120px; width: 380px; height: 380px; pointer-events: none"><div class="de-gas" style="position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(80px); opacity: 0.55"></div><div class="de-gas-2" style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 70%); filter: blur(30px)"></div></div>
+        <div style="position: relative; flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px">
+          <h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.05; font-weight: 600; letter-spacing: -0.04em">¿Quieres ser nuestro próximo caso de éxito?</h2>
+          <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #A1A1AA">Cuéntanos qué quieres lograr y te proponemos cómo llegar ahí.</p>
+        </div>
+        <div class="de-hero-ctas" style="position: relative; display: flex; flex-wrap: wrap; gap: 12px">
+          <a href="/contacto/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; text-decoration: none; font-size: 16px; font-weight: 600">Agenda una reunión <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+          <a href="https://wa.me/56940780495" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 24px; border-radius: 999px; background: #25D366; color: #0B0B0D; text-decoration: none; font-size: 16px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"></path></svg> WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer style="background: #0B0B0D; color: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 80px 32px 40px; display: flex; flex-wrap: wrap; gap: 48px">
+      <div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 18px">
+        <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><img loading="lazy" decoding="async" src="https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png" alt="Digital Energy" width="111" height="27" style="display: block; height: 27px; width: auto"></a>
+        <p style="margin: 0; max-width: 320px; font-size: 15px; line-height: 1.55; color: #A1A1AA">Estudio creativo de branding, publicidad digital y diseño web para pymes.</p>
+        <div style="display: flex; gap: 10px"><a href="https://www.instagram.com/digital.energy.lab/" target="_blank" rel="noopener" aria-label="Instagram" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6"></circle></svg></a><a href="https://www.linkedin.com/company/digitalenergy-cl" target="_blank" rel="noopener" aria-label="LinkedIn" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-4a2 2 0 0 1 4 0v4"></path><path d="M12 10v7"></path></svg></a><a href="https://www.facebook.com/people/Digital-Energy/" target="_blank" rel="noopener" aria-label="Facebook" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"></path></svg></a></div>
+      </div>
+      <div style="flex: 1 1 200px"><h3 style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Servicios</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px"><li><a href="/branding/" style="text-decoration: none; color: #A1A1AA">Branding y dirección de arte</a></li><li><a href="/publicidad-digital/" style="text-decoration: none; color: #A1A1AA">Publicidad digital y SEO</a></li><li><a href="/diseno-web/" style="text-decoration: none; color: #A1A1AA">Diseño web y apps</a></li><li><a href="/email-marketing/" style="text-decoration: none; color: #A1A1AA">Email marketing y contenido</a></li></ul></div>
+      <div style="flex: 1 1 160px"><h3 style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Agencia</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+        <li><a href="/casos/" style="text-decoration: none; color: #A1A1AA">Casos de éxito</a></li>
+        <li><a href="/#proceso" style="text-decoration: none; color: #A1A1AA">Cómo trabajamos</a></li>
+        <li><a href="/contacto/" style="text-decoration: none; color: #A1A1AA">Trabaja con nosotros</a></li>
+      </ul></div>
+      <div style="flex: 1 1 200px"><h3 style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Contacto</h3><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+        <li><a href="mailto:info@digitalenergy.cl" style="text-decoration: none; color: #A1A1AA">info@digitalenergy.cl</a></li>
+        <li><a href="https://wa.me/56940780495" target="_blank" rel="noopener" style="text-decoration: none; color: #A1A1AA">WhatsApp +56 9 4078 0495</a></li>
+        <li style="color: #A1A1AA">Viña del Mar, Chile</li>
+      </ul></div>
+      <p style="flex: 1 1 100%; margin: 0; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #A1A1AA">© 2026 Digital Energy · Agencia de diseño y marketing digital · Viña del Mar, Chile</p>
+    </div>
+  </footer>
+</div>
+<script>
+(function(){
+  var b=document.querySelector('.de-site .de-menu-btn'),p=document.getElementById('de-menu-panel');
+  if(!b||!p)return;
+  function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');
+    var c=b.querySelector('.de-ico-close'),n=b.querySelector('.de-ico-open');if(c)c.hidden=!o;if(n)n.hidden=o;}
+  b.addEventListener('click',function(){set(p.hidden);});
+  p.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+})();
+</script>
+</div>
