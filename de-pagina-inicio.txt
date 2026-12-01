@@ -220,40 +220,40 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
       <div class="de-marquee" style="position: relative; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%)">
       <div class="de-track" style="display: flex; width: max-content">
       <ul style="list-style: none; margin: 0; padding: 0 72px 0 0; display: flex; align-items: center; gap: 72px">
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-latam.png}}" alt="LATAM Investments" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-goldenwest.png}}" alt="Golden West" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-aravena.png}}" alt="Aravena &amp; Cea" style="max-width: 160px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-sanzai.png}}" alt="SanZai" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-skylook.png}}" alt="Skylook" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mandala.png}}" alt="Mandala Films" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mangata.png}}" alt="Mangata" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-rednativa.png}}" alt="Red Nativa" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-zeenply.png}}" alt="Zeenply" style="max-width: 130px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-containersya.png}}" alt="Containers Ya!" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-hermes.png}}" alt="Hermes Plataforma" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-eva.png}}" alt="EVA Plataforma" style="max-width: 128px; max-height: 42px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-solarmym.png}}" alt="Solarmym" style="max-width: 160px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-more.png}}" alt="More Containers" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-zarey.png}}" alt="Zarey Consultores" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mgm.png}}" alt="MGM Auditores" style="max-width: 96px; max-height: 36px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-latam.png}}" alt="LATAM Investments" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-goldenwest.png}}" alt="Golden West" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-aravena.png}}" alt="Aravena &amp; Cea" style="max-width: 160px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-sanzai.png}}" alt="SanZai" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-skylook.png}}" alt="Skylook" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-mandala.png}}" alt="Mandala Films" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-mangata.png}}" alt="Mangata" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-rednativa.png}}" alt="Red Nativa" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-zeenply.png}}" alt="Zeenply" style="max-width: 130px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-containersya.png}}" alt="Containers Ya!" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-hermes.png}}" alt="Hermes Plataforma" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-eva.png}}" alt="EVA Plataforma" style="max-width: 128px; max-height: 42px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-solarmym.png}}" alt="Solarmym" style="max-width: 160px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-more.png}}" alt="More Containers" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-zarey.png}}" alt="Zarey Consultores" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-mgm.png}}" alt="MGM Auditores" style="max-width: 96px; max-height: 36px; width: auto; height: auto; opacity: 0.85"></li>
       </ul>
       <ul aria-hidden="true" style="list-style: none; margin: 0; padding: 0 72px 0 0; display: flex; align-items: center; gap: 72px">
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-latam.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-goldenwest.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-aravena.png}}" alt="" style="max-width: 160px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-sanzai.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-skylook.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mandala.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mangata.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-rednativa.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-zeenply.png}}" alt="" style="max-width: 130px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-containersya.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-hermes.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-eva.png}}" alt="" style="max-width: 128px; max-height: 42px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-solarmym.png}}" alt="" style="max-width: 160px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-more.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-zarey.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
-        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mgm.png}}" alt="" style="max-width: 96px; max-height: 36px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-latam.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-goldenwest.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-aravena.png}}" alt="" style="max-width: 160px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-sanzai.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-skylook.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-mandala.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-mangata.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-rednativa.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-zeenply.png}}" alt="" style="max-width: 130px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-containersya.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-hermes.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-eva.png}}" alt="" style="max-width: 128px; max-height: 42px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-solarmym.png}}" alt="" style="max-width: 160px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-more.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-zarey.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img loading="lazy" decoding="async" src="{{IMG:de-mgm.png}}" alt="" style="max-width: 96px; max-height: 36px; width: auto; height: auto; opacity: 0.85"></li>
       </ul>
       </div>
       </div>
@@ -268,7 +268,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
           <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Servicios</p>
           <h2 id="servicios-titulo" style="margin: 0; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em">La energía que tu marca necesita.</h2>
         </div>
-        <p style="margin: 0; flex: 0 1 400px; font-size: 18px; line-height: 1.55; color: #52525B">Un solo equipo para la marca, la publicidad y el sitio web. Todo conectado, con una estrategia en común.</p>
+        <p style="margin: 0; flex: 0 1 400px; font-size: 18px; line-height: 1.55; color: #52525B">Somos una agencia de marketing digital en Viña del Mar: un solo equipo para la marca, la publicidad y el sitio web, con una estrategia en común.</p>
       </div>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px">
@@ -363,7 +363,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
         <article style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #17171B; border: 1px solid rgba(255,255,255,0.08)">
-          <img src="{{IMG:de-latam-portada.webp}}" alt="Portada del brandbook de LATAM Investments" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 49.6993% 38.6606%; object-view-box: inset(18.5223% 30.6492% 29.3877% 30.2828%)">
+          <img loading="lazy" decoding="async" src="{{IMG:de-latam-portada.webp}}" srcset="{{SRCSET:de-latam-portada.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Portada del brandbook de LATAM Investments" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 49.6993% 38.6606%; object-view-box: inset(18.5223% 30.6492% 29.3877% 30.2828%)">
           <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
             <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A1A1AA; letter-spacing: 0.04em">LATAM INVESTMENTS · BRANDING + WEB</p>
             <p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em; background: linear-gradient(90deg, #FF8FC7, #C9A2FF); -webkit-background-clip: text; background-clip: text; color: transparent">Nueva identidad</p>
@@ -371,7 +371,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
           </div>
         </article>
         <article style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #17171B; border: 1px solid rgba(255,255,255,0.08)">
-          <img src="{{IMG:de-eva-emails.webp}}" alt="Campañas de email de Plataforma EVA" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+          <img loading="lazy" decoding="async" src="{{IMG:de-eva-emails.webp}}" srcset="{{SRCSET:de-eva-emails.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Campañas de email de Plataforma EVA" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
           <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
             <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A1A1AA; letter-spacing: 0.04em">PLATAFORMA EVA · ESTRATEGIA + EMAIL + SEO</p>
             <p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em; background: linear-gradient(90deg, #C9A2FF, #8FD3FF); -webkit-background-clip: text; background-clip: text; color: transparent">Marketing 360°</p>
@@ -379,7 +379,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
           </div>
         </article>
         <article style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #17171B; border: 1px solid rgba(255,255,255,0.08)">
-          <img src="{{IMG:de-more-portada.webp}}" alt="Portada del brandbook de More Containers" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+          <img loading="lazy" decoding="async" src="{{IMG:de-more-portada.webp}}" srcset="{{SRCSET:de-more-portada.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Portada del brandbook de More Containers" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
           <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
             <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A1A1AA; letter-spacing: 0.04em">MORE CONTAINERS · BRANDING + WEB</p>
             <p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em; background: linear-gradient(90deg, #8FD3FF, #FF8FC7); -webkit-background-clip: text; background-clip: text; color: transparent">Marca sólida</p>
@@ -505,7 +505,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
   <footer style="background: #0B0B0D; color: #FFFFFF; border-top: 1px solid rgba(255,255,255,0.1)">
     <div style="max-width: 1240px; margin: 0 auto; padding: 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
       <div style="display: flex; align-items: center; gap: 10px">
-        <img src="https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png" alt="Digital Energy" width="111" height="27" style="display: block; height: 27px; width: auto">
+        <img loading="lazy" decoding="async" src="https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png" alt="Digital Energy" width="111" height="27" style="display: block; height: 27px; width: auto">
       </div>
       <nav aria-label="Pie de página" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px">
         <a href="#servicios" style="text-decoration: none; color: #A1A1AA">Servicios</a>
@@ -528,6 +528,8 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
     </div>
   </footer>
 </div>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://digitalenergy.cl/#negocio", "name": "Digital Energy", "description": "Agencia de marketing digital en Viña del Mar: branding, campañas en Google y Meta, diseño web y email marketing para pymes.", "url": "https://digitalenergy.cl/", "logo": "https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png", "image": "https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png", "telephone": "+56940780495", "email": "info@digitalenergy.cl", "address": {"@type": "PostalAddress", "addressLocality": "Viña del Mar", "addressRegion": "Valparaíso", "addressCountry": "CL"}, "areaServed": {"@type": "Country", "name": "Chile"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "17:00"}], "sameAs": ["https://www.instagram.com/digital.energy.lab/", "https://www.linkedin.com/company/digitalenergy-cl", "https://www.facebook.com/people/Digital-Energy/"]}</script>
 <script>
 (function(){
   var b=document.querySelector('.de-site .de-menu-btn'),p=document.getElementById('de-menu-panel');
