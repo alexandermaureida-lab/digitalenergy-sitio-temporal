@@ -85,6 +85,28 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
 .de-site .de-form-msg{grid-column:1 / -1;margin:0;font-size:15px;text-align:center}
 .de-site .de-form-msg.ok{color:#86EFAC}.de-site .de-form-msg.err{color:#FCA5A5}
 .de-site :focus-visible{outline:2px solid #C9A2FF;outline-offset:3px}
+
+/* Ajustes móviles (dic 2026) */
+@keyframes de-orbita{to{transform:rotate(360deg)}}
+.de-site #de-orb{animation:de-orbita 48s linear infinite}
+@media (prefers-reduced-motion: reduce){.de-site #de-orb{animation:none}}
+@media (max-width: 640px){
+.de-site #inicio{position:relative}
+.de-site #inicio > div:first-child{position:relative;z-index:1;min-height:calc(100svh - 112px)}
+.de-site #inicio > div:first-child > p:first-child{white-space:nowrap;font-size:11.5px !important;letter-spacing:0 !important;padding:7px 12px !important;gap:8px !important}
+.de-site #inicio > div:first-child > div:last-child{margin-top:auto;padding-top:24px !important}
+.de-site #inicio > div:nth-child(2){position:absolute !important;left:0;right:0;top:40px;height:min(560px,80svh);display:flex !important;align-items:center;justify-content:center;z-index:0;pointer-events:none;opacity:.85}
+.de-site #inicio > div:nth-child(2) > div:nth-of-type(1){max-width:420px !important}
+.de-site #inicio > div:nth-child(2) > div:nth-of-type(2){display:none !important}
+.de-site #inicio > div:last-child{position:relative;z-index:1}
+}
+@media (max-width: 640px), (hover: none){
+.de-site .de-card:hover{background-color:#F4F4F5 !important;color:inherit;transform:none}
+.de-site .de-card:hover .de-glow{opacity:0 !important}
+.de-site .de-card:hover .de-icon{background-color:#0B0B0D !important;color:#FFFFFF !important}
+.de-site .de-card:hover p,.de-site .de-card:hover span{color:#52525B !important}
+.de-site .de-card:hover li{background-color:#FFFFFF !important;border-color:#E4E4E7 !important}
+}
 </style>
 <div style="font-family: 'DM Sans', system-ui, sans-serif; color: #0B0B0D; background: #FFFFFF; width: 100%; overflow: hidden">
 
@@ -94,8 +116,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
     <!-- Navegación -->
     <header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
       <a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF" aria-label="Digital Energy, ir al inicio">
-        <span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em">Digital Energy</span>
-        <span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #FFFFFF 0%, rgba(255,255,255,0) 38%), conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7)"></span>
+        <img src="https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png" alt="Digital Energy" width="123" height="30" style="display: block; height: 30px; width: auto">
       </a>
       <button type="button" class="de-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="de-menu-panel" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.22); background: transparent; color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
         <span class="de-ico-close" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></span>
@@ -485,8 +506,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
   <footer style="background: #0B0B0D; color: #FFFFFF; border-top: 1px solid rgba(255,255,255,0.1)">
     <div style="max-width: 1240px; margin: 0 auto; padding: 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
       <div style="display: flex; align-items: center; gap: 10px">
-        <span style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em">Digital Energy</span>
-        <span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #FFFFFF 0%, rgba(255,255,255,0) 38%), conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7)"></span>
+        <img src="https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png" alt="Digital Energy" width="111" height="27" style="display: block; height: 27px; width: auto">
       </div>
       <nav aria-label="Pie de página" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px">
         <a href="#servicios" style="text-decoration: none; color: #A1A1AA">Servicios</a>

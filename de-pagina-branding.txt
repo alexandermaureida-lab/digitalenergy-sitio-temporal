@@ -61,13 +61,35 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
 .de-site .de-form-msg{grid-column:1 / -1;margin:0;font-size:15px;text-align:center}
 .de-site .de-form-msg.ok{color:#86EFAC}.de-site .de-form-msg.err{color:#FCA5A5}
 .de-site :focus-visible{outline:2px solid #C9A2FF;outline-offset:3px}
+
+/* Ajustes móviles (dic 2026) */
+@keyframes de-orbita{to{transform:rotate(360deg)}}
+.de-site #de-orb{animation:de-orbita 48s linear infinite}
+@media (prefers-reduced-motion: reduce){.de-site #de-orb{animation:none}}
+@media (max-width: 640px){
+.de-site #inicio{position:relative}
+.de-site #inicio > div:first-child{position:relative;z-index:1;min-height:calc(100svh - 112px)}
+.de-site #inicio > div:first-child > p:first-child{white-space:nowrap;font-size:11.5px !important;letter-spacing:0 !important;padding:7px 12px !important;gap:8px !important}
+.de-site #inicio > div:first-child > div:last-child{margin-top:auto;padding-top:24px !important}
+.de-site #inicio > div:nth-child(2){position:absolute !important;left:0;right:0;top:40px;height:min(560px,80svh);display:flex !important;align-items:center;justify-content:center;z-index:0;pointer-events:none;opacity:.85}
+.de-site #inicio > div:nth-child(2) > div:nth-of-type(1){max-width:420px !important}
+.de-site #inicio > div:nth-child(2) > div:nth-of-type(2){display:none !important}
+.de-site #inicio > div:last-child{position:relative;z-index:1}
+}
+@media (max-width: 640px), (hover: none){
+.de-site .de-card:hover{background-color:#F4F4F5 !important;color:inherit;transform:none}
+.de-site .de-card:hover .de-glow{opacity:0 !important}
+.de-site .de-card:hover .de-icon{background-color:#0B0B0D !important;color:#FFFFFF !important}
+.de-site .de-card:hover p,.de-site .de-card:hover span{color:#52525B !important}
+.de-site .de-card:hover li{background-color:#FFFFFF !important;border-color:#E4E4E7 !important}
+}
 </style>
 <div style="font-family: 'DM Sans', system-ui, sans-serif; color: #0B0B0D; background: #FFFFFF; width: 100%; overflow: hidden">
 
   <section class="de-hero" style="position: relative; overflow: hidden; background: #0B0B0D; color: #FFFFFF; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 240px)">
     <div aria-hidden="true" style="position: absolute; right: -120px; top: 40px; width: 560px; height: 560px; pointer-events: none"><div class="de-gas" style="position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(80px); opacity: 0.45"></div><div class="de-gas-2" style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 70%); filter: blur(30px)"></div></div>
     <div style="position: relative"><header style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
-      <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF" aria-label="Digital Energy, ir al inicio"><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em">Digital Energy</span><span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #FFFFFF 0%, rgba(255,255,255,0) 38%), conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7)"></span></a>
+      <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF" aria-label="Digital Energy, ir al inicio"><img src="https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png" alt="Digital Energy" width="123" height="30" style="display: block; height: 30px; width: auto"></a>
       <button type="button" class="de-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="de-menu-panel" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.22); background: transparent; color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
         <span class="de-ico-close" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></span>
         <span class="de-ico-open"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16"></path><path d="M4 16h16"></path></svg></span>
@@ -256,7 +278,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
   <footer style="background: #0B0B0D; color: #FFFFFF">
     <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 80px 32px 40px; display: flex; flex-wrap: wrap; gap: 48px">
       <div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 18px">
-        <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><span style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em">Digital Energy</span><span aria-hidden="true" style="width: 19px; height: 19px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #FFFFFF 0%, rgba(255,255,255,0) 38%), conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7)"></span></a>
+        <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><img src="https://digitalenergy.cl/wp-content/uploads/2025/03/DIGITAL-ENERGY-2-1.png" alt="Digital Energy" width="111" height="27" style="display: block; height: 27px; width: auto"></a>
         <p style="margin: 0; max-width: 320px; font-size: 15px; line-height: 1.55; color: #A1A1AA">Estudio creativo de branding, publicidad digital y diseño web para pymes.</p>
         <div style="display: flex; gap: 10px"><a href="https://www.instagram.com/digital.energy.lab/" target="_blank" rel="noopener" aria-label="Instagram" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6"></circle></svg></a><a href="https://www.linkedin.com/company/digitalenergy-cl" target="_blank" rel="noopener" aria-label="LinkedIn" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-4a2 2 0 0 1 4 0v4"></path><path d="M12 10v7"></path></svg></a><a href="https://www.facebook.com/people/Digital-Energy/" target="_blank" rel="noopener" aria-label="Facebook" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"></path></svg></a></div>
       </div>
