@@ -142,10 +142,8 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
     <!-- Contenido hero -->
     <div id="inicio" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 120px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
       <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-        <p style="margin: 0; display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D4D4D8; letter-spacing: 0.02em">
-          <span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #8FD3FF"></span>
-          Estudio creativo · Viña del Mar, Chile
-        </p>
+        <p style="margin: 0; display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D4D4D8; letter-spacing: 0.02em"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: rgb(143, 211, 255)"></span>
+          Estudio creativo · Viña del Mar</p>
         <h1 style="margin: 0; font-size: clamp(48px, 7vw, 92px); line-height: 0.98; font-weight: 600; letter-spacing: -0.045em">Eleva tu marca al <span style="background: linear-gradient(90deg, #FF8FC7, #C9A2FF 45%, #8FD3FF); -webkit-background-clip: text; background-clip: text; color: transparent">siguiente nivel.</span></h1>
         <p style="margin: 0; max-width: 540px; font-size: 20px; line-height: 1.5; color: #A1A1AA">Branding, campañas en Google y Meta, y sitios web para pymes chilenas. Estrategia, diseño y resultados que medimos contigo cada mes.</p>
         <div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
