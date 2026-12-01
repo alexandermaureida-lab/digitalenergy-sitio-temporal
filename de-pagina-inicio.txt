@@ -65,7 +65,8 @@ footer > div{flex-direction:column;align-items:flex-start !important}
 </style>
 <style>
 /* Aislamiento del diseño frente a los estilos del tema */
-body.elementor-template-canvas{margin:0;background:#0B0B0D}
+body.page-template-elementor_canvas{margin:0;background:#0B0B0D;cursor:auto}
+body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-preloader,.clb-popup,.scroll-top,.ohio-to-top){display:none !important}
 .de-site{-webkit-font-smoothing:antialiased;line-height:1.5}
 .de-site *,.de-site *::before,.de-site *::after{box-sizing:border-box}
 .de-site :is(h1,h2,h3,h4,p,li,span,label,legend,blockquote,figcaption,small,summary,dt,dd){font-family:inherit;color:inherit;text-transform:none}
