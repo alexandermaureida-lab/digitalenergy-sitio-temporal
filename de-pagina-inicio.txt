@@ -483,7 +483,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
             <option>Aún no lo sé</option>
           </select>
         </label>
-        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8">Presupuesto mensual
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8">Presupuesto
           <select name="presupuesto" style="min-height: 50px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: #0B0B0D; color: #FFFFFF; font-size: 16px">
             <option>$300.000 – $500.000</option>
             <option>$600.000 – $900.000</option>

@@ -71,10 +71,11 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
 .de-site #inicio > div:first-child{position:relative;z-index:1;min-height:calc(100svh - 112px)}
 .de-site #inicio > div:first-child > p:first-child{white-space:nowrap;font-size:11.5px !important;letter-spacing:0 !important;padding:7px 12px !important;gap:8px !important}
 .de-site #inicio > div:first-child > div:last-child{margin-top:auto;padding-top:24px !important}
-.de-site #inicio > div:nth-child(2){position:absolute !important;left:0;right:0;top:40px;height:min(560px,80svh);display:flex !important;align-items:center;justify-content:center;z-index:0;pointer-events:none;opacity:.85}
+.de-site #inicio > div:nth-child(2){position:absolute !important;left:0;right:0;top:170px;height:min(520px,72svh);display:flex !important;align-items:center;justify-content:center;z-index:0;pointer-events:none;opacity:.85}
 .de-site #inicio > div:nth-child(2) > div:nth-of-type(1){max-width:420px !important}
 .de-site #inicio > div:nth-child(2) > div:nth-of-type(2){display:none !important}
 .de-site #inicio > div:last-child{position:relative;z-index:1}
+.de-site #inicio > div:first-child > p:nth-of-type(2){text-shadow:0 1px 12px rgba(11,11,13,.9)}
 }
 @media (max-width: 640px), (hover: none){
 .de-site .de-card:hover{background-color:#F4F4F5 !important;color:inherit;transform:none}
@@ -146,7 +147,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
             <button type="button" class="de-chip" aria-pressed="false">Branding</button><button type="button" class="de-chip" aria-pressed="false">Publicidad digital</button><button type="button" class="de-chip" aria-pressed="false">SEO</button><button type="button" class="de-chip" aria-pressed="false">Sitio web</button><button type="button" class="de-chip" aria-pressed="false">App</button><button type="button" class="de-chip" aria-pressed="false">Email marketing</button><button type="button" class="de-chip" aria-pressed="false">Contenido para redes</button><button type="button" class="de-chip" aria-pressed="false">Aún no lo sé</button>
           </div>
         </fieldset>
-        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8; grid-column: 1 / -1">Presupuesto mensual aproximado
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8; grid-column: 1 / -1">Presupuesto
           <select name="presupuesto" style="min-height: 52px; padding: 0 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: #0B0B0D; color: #FFFFFF; font-size: 16px; padding: 0 14px">
             <option>$300.000 – $500.000</option><option>$600.000 – $900.000</option><option>Más de $1.000.000</option><option>Prefiero conversarlo</option>
           </select>
