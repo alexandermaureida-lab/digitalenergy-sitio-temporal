@@ -1,0 +1,558 @@
+<div class="de-site">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0D}
+a{color:#FFFFFF}a:hover{color:#D8C8FF}
+input,select,textarea,button{font-family:inherit}
+@keyframes de-flotar-1{0%,100%{transform:translate(0,0) scale(1);border-radius:42% 58% 63% 37%/45% 40% 60% 55%}33%{transform:translate(9%,-7%) scale(1.1);border-radius:58% 42% 38% 62%/55% 62% 38% 45%}66%{transform:translate(-5%,6%) scale(0.94);border-radius:50% 50% 45% 55%/40% 58% 42% 60%}}
+@keyframes de-flotar-2{0%,100%{transform:translate(0,0) scale(1) rotate(0deg);border-radius:55% 45% 40% 60%/50% 60% 40% 50%}50%{transform:translate(-10%,8%) scale(1.12) rotate(40deg);border-radius:40% 60% 62% 38%/60% 40% 60% 40%}}
+@keyframes de-flotar-3{0%,100%{transform:translate(0,0) scale(1);border-radius:48% 52% 60% 40%/42% 55% 45% 58%}40%{transform:translate(7%,-10%) scale(1.08);border-radius:62% 38% 45% 55%/55% 45% 55% 45%}75%{transform:translate(-8%,-2%) scale(0.95);border-radius:45% 55% 52% 48%/60% 40% 60% 40%}}
+@keyframes de-respirar{0%,100%{transform:scale(0.9);opacity:0.75}50%{transform:scale(1.18);opacity:1}}
+@media (prefers-reduced-motion: reduce){.de-blob{animation:none !important}}
+.de-card{transition:background-color .35s ease,color .35s ease,transform .35s ease}
+.de-card:hover{background-color:#0B0B0D !important;color:#FFFFFF;transform:translateY(-4px)}
+.de-card > *{position:relative;z-index:1}
+.de-card > .de-glow{position:absolute;z-index:0;transition:opacity .45s ease}
+.de-card:hover .de-glow{opacity:.55 !important}
+.de-card .de-icon{transition:background-color .35s ease,color .35s ease}
+.de-card:hover .de-icon{background-color:#FFFFFF !important;color:#0B0B0D !important}
+.de-card:hover p,.de-card:hover span{color:#A1A1AA !important}
+.de-card li{transition:background-color .35s ease,border-color .35s ease}
+.de-card:hover li{background-color:transparent !important;border-color:rgba(255,255,255,0.22) !important}
+@media (prefers-reduced-motion: reduce){.de-card,.de-card .de-glow{transition:none}.de-card:hover{transform:none}}
+@keyframes de-desfile{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.de-track{animation:de-desfile 50s linear infinite}
+.de-marquee:hover .de-track{animation-play-state:paused}
+.de-marquee li img{transition:opacity .3s ease}
+.de-marquee li:hover img{opacity:1 !important}
+@media (max-width: 640px){.de-track{animation-duration:35s}.de-marquee ul{gap:48px !important;padding-right:48px !important}}
+@media (prefers-reduced-motion: reduce){.de-track{animation:none !important}.de-marquee{overflow-x:auto !important}}
+.de-menu-btn{display:none}
+.de-menu-panel a{display:flex;align-items:center;min-height:56px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#FFFFFF;font-size:20px;font-weight:500}
+@media (min-width: 641px){.de-menu-panel{display:none !important}}
+@media (max-width: 640px){
+header,section > div,footer > div{padding-left:20px !important;padding-right:20px !important}
+header{padding-top:18px !important;padding-bottom:18px !important}
+nav[aria-label="Principal"]{display:none !important}
+.de-menu-btn{display:inline-flex !important}
+#inicio{padding-top:32px !important;padding-bottom:56px !important;gap:40px !important}
+#inicio > div:first-child{gap:22px !important}
+#inicio > div:first-child > p:nth-of-type(2){font-size:17px !important}
+#inicio > div:first-child > div a{flex:1 1 100%;justify-content:center}
+#inicio > div:nth-child(2){flex-basis:100% !important}
+#inicio > div:nth-child(2) > div:nth-of-type(1){max-width:320px !important}
+#inicio > div:nth-child(2) > div:nth-of-type(2){left:8px !important;bottom:0 !important}
+#inicio > div:last-child{grid-template-columns:repeat(2,minmax(0,1fr)) !important;margin-top:0 !important}
+#inicio > div:last-child > div{padding:20px !important}
+#inicio > div:last-child > div > p:first-child{font-size:28px !important}
+#inicio > div:last-child > div > p:last-child{font-size:13px !important}
+section[aria-labelledby="clientes-titulo"] > div{padding-top:40px !important;padding-bottom:40px !important;gap:20px !important}
+#servicios > div,#casos > div,#contacto > div{padding-top:72px !important;padding-bottom:72px !important;gap:36px !important}
+#proceso > div{padding-top:72px !important;padding-bottom:40px !important;gap:32px !important}
+#nosotros > div{padding-top:24px !important;padding-bottom:72px !important}
+#nosotros figure{gap:24px !important;border-radius:24px !important}
+#nosotros figure > svg{width:40px;height:40px}
+.de-card{min-height:0 !important;padding:26px !important}
+#casos article > div:last-child{padding:22px !important}
+#casos article p:nth-child(2){font-size:36px !important}
+#proceso li{padding:22px 0 6px !important}
+form[aria-label="Formulario de contacto"]{grid-template-columns:minmax(0,1fr) !important;padding:22px !important;border-radius:22px !important}
+form[aria-label="Formulario de contacto"] label{grid-column:1 / -1 !important}
+#contacto > div > div:first-child a[href="#contacto"]{align-self:stretch !important;justify-content:center}
+footer > div{flex-direction:column;align-items:flex-start !important}
+}
+</style>
+<style>
+/* Aislamiento del diseño frente a los estilos del tema */
+body.elementor-template-canvas{margin:0;background:#0B0B0D}
+.de-site{-webkit-font-smoothing:antialiased;line-height:1.5}
+.de-site *,.de-site *::before,.de-site *::after{box-sizing:border-box}
+.de-site :is(h1,h2,h3,h4,p,li,span,label,legend,blockquote,figcaption,small,summary,dt,dd){font-family:inherit;color:inherit;text-transform:none}
+.de-site :is(h1,h2,h3,h4){font-weight:600}
+.de-site a{text-decoration:none}
+.de-site img{max-width:100%;height:auto}
+.de-site button,.de-site input,.de-site select,.de-site textarea{font-family:inherit;letter-spacing:normal;text-transform:none;box-shadow:none}
+.de-site input::placeholder,.de-site textarea::placeholder{color:#71717A;opacity:1}
+.de-site ul,.de-site ol{margin-left:0}
+.de-site .de-menu-panel[hidden]{display:none !important}
+.de-site [hidden]{display:none !important}
+.de-site .de-chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:transparent;color:#D4D4D8;font-size:15px;font-weight:500;cursor:pointer}
+.de-site .de-chip[aria-pressed="true"]{border-color:#C9A2FF;background:rgba(201,162,255,0.18);color:#FFFFFF;font-weight:600}
+.de-site .de-filter{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #D4D4D8;background:#FFFFFF;color:#0B0B0D;font-size:15px;font-weight:500;cursor:pointer}
+.de-site .de-filter[aria-pressed="true"]{border-color:#0B0B0D;background:#0B0B0D;color:#FFFFFF;font-weight:600}
+.de-site .de-form-msg{grid-column:1 / -1;margin:0;font-size:15px;text-align:center}
+.de-site .de-form-msg.ok{color:#86EFAC}.de-site .de-form-msg.err{color:#FCA5A5}
+.de-site :focus-visible{outline:2px solid #C9A2FF;outline-offset:3px}
+</style>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #0B0B0D; background: #FFFFFF; width: 100%; overflow: hidden">
+
+  <!-- ============ HERO (oscuro) ============ -->
+  <section style="position: relative; overflow: hidden; isolation: isolate; background: #0B0B0D; color: #FFFFFF; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 240px)">
+
+    <!-- Navegación -->
+    <header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+      <a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF" aria-label="Digital Energy, ir al inicio">
+        <span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em">Digital Energy</span>
+        <span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #FFFFFF 0%, rgba(255,255,255,0) 38%), conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7)"></span>
+      </a>
+      <button type="button" class="de-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="de-menu-panel" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.22); background: transparent; color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+        <span class="de-ico-close" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></span>
+        <span class="de-ico-open"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16"></path><path d="M4 16h16"></path></svg></span>
+      </button>
+      <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px">
+        <a href="#servicios" style="text-decoration: none; color: #D4D4D8">Servicios</a>
+        <a href="#casos" style="text-decoration: none; color: #D4D4D8">Casos</a>
+        <a href="#proceso" style="text-decoration: none; color: #D4D4D8">Cómo trabajamos</a>
+        <a href="#nosotros" style="text-decoration: none; color: #D4D4D8">Nosotros</a>
+        <a href="#contacto" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; font-weight: 600">Agenda una reunión</a>
+      </nav>
+      <nav id="de-menu-panel" hidden class="de-menu-panel" aria-label="Menú móvil" style="flex: 1 1 100%; display: flex; flex-direction: column; padding: 8px 0 20px">
+          <a href="#servicios">Servicios</a>
+          <a href="#casos">Casos</a>
+          <a href="#proceso">Cómo trabajamos</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#contacto" style="margin-top: 20px; justify-content: center; border: 0; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; font-size: 16px; font-weight: 600">Agenda una reunión</a>
+        </nav>
+    </header>
+
+    <!-- Contenido hero -->
+    <div id="inicio" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 120px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
+      <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+        <p style="margin: 0; display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D4D4D8; letter-spacing: 0.02em">
+          <span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #8FD3FF"></span>
+          Estudio creativo · Viña del Mar, Chile
+        </p>
+        <h1 style="margin: 0; font-size: clamp(48px, 7vw, 92px); line-height: 0.98; font-weight: 600; letter-spacing: -0.045em">Eleva tu marca al <span style="background: linear-gradient(90deg, #FF8FC7, #C9A2FF 45%, #8FD3FF); -webkit-background-clip: text; background-clip: text; color: transparent">siguiente nivel.</span></h1>
+        <p style="margin: 0; max-width: 540px; font-size: 20px; line-height: 1.5; color: #A1A1AA">Branding, campañas en Google y Meta, y sitios web para pymes chilenas. Estrategia, diseño y resultados que medimos contigo cada mes.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 8px">
+          <a href="#contacto" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; text-decoration: none; font-size: 16px; font-weight: 600">
+            Agenda un diagnóstico gratis
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+          </a>
+          <a href="#casos" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.28); color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 500">Ver casos de éxito</a>
+        </div>
+      </div>
+
+      <!-- Esfera de marca -->
+      <div style="flex: 1 1 380px; min-width: 0; display: flex; justify-content: center; position: relative">
+        <!-- Filtro de distorsión acuosa -->
+        <svg aria-hidden="true" width="0" height="0" style="position: absolute; width: 0; height: 0; overflow: hidden">
+          <defs>
+            <filter id="de-agua" x="-40%" y="-40%" width="180%" height="180%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.006 0.010" numOctaves="2" seed="7" result="ruido">
+                <animate attributeName="baseFrequency" dur="22s" values="0.006 0.010;0.011 0.006;0.006 0.010" repeatCount="indefinite"></animate>
+              </feTurbulence>
+              <feDisplacementMap in="SourceGraphic" in2="ruido" scale="70" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+            </filter>
+          </defs>
+        </svg>
+        <!-- Nube de gas iridiscente -->
+        <div aria-hidden="true" style="position: relative; width: 100%; max-width: 520px; aspect-ratio: 1; opacity: 1" id="de-orb">
+          <div id="de-orb-group" style="position: absolute; inset: 0; transform: none; filter: url(#de-agua) saturate(1.6) hue-rotate(0deg); will-change: transform">
+            <div style="position: absolute; left: 0%; top: 6%; width: 70%; height: 70%; transform: none" data-orb="1">
+              <div class="de-blob" style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 50% 50%, rgba(255,143,199,0.95) 0%, rgba(255,143,199,0.45) 40%, rgba(255,143,199,0) 72%); filter: blur(28px); mix-blend-mode: screen; animation: de-flotar-1 15s ease-in-out infinite"></div>
+            </div>
+            <div style="position: absolute; right: 0%; top: 16%; width: 74%; height: 74%; transform: none" data-orb="2">
+              <div class="de-blob" style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 50% 50%, rgba(201,162,255,0.95) 0%, rgba(201,162,255,0.4) 42%, rgba(201,162,255,0) 72%); filter: blur(32px); mix-blend-mode: screen; animation: de-flotar-2 19s ease-in-out infinite"></div>
+            </div>
+            <div style="position: absolute; left: 16%; bottom: 0%; width: 66%; height: 66%; transform: none" data-orb="3">
+              <div class="de-blob" style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 50% 50%, rgba(143,211,255,0.95) 0%, rgba(143,211,255,0.4) 40%, rgba(143,211,255,0) 72%); filter: blur(30px); mix-blend-mode: screen; animation: de-flotar-3 17s ease-in-out infinite"></div>
+            </div>
+            <div style="position: absolute; left: 30%; top: 28%; width: 42%; height: 42%; transform: none" data-orb="4">
+              <div class="de-blob" style="width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 50% 50%, rgba(255,255,255,0.85) 0%, rgba(232,246,255,0.35) 45%, rgba(255,255,255,0) 75%); filter: blur(22px); mix-blend-mode: screen; animation: de-respirar 9s ease-in-out infinite"></div>
+            </div>
+          </div>
+        </div>
+        <div style="position: absolute; left: 0; bottom: 8%; display: flex; flex-direction: column; gap: 4px; padding: 16px 18px; border-radius: 16px; background: rgba(20,20,24,0.72); border: 1px solid rgba(255,255,255,0.12); backdrop-filter: blur(12px)">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A1A1AA">Reporte mensual</span>
+          <span style="font-size: 18px; font-weight: 600">Métricas claras, sin humo</span>
+        </div>
+      </div>
+
+      <!-- Cifras -->
+      <div style="position: relative; z-index: 2; flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.12); border-radius: 20px; overflow: hidden; margin-top: 24px">
+        <div style="background: #0B0B0D; padding: 28px 28px">
+          <p style="margin: 0; font-size: 40px; font-weight: 600; letter-spacing: -0.03em">+55</p>
+          <p style="margin: 6px 0 0; font-size: 15px; color: #A1A1AA">proyectos entregados</p>
+        </div>
+        <div style="background: #0B0B0D; padding: 28px 28px">
+          <p style="margin: 0; font-size: 40px; font-weight: 600; letter-spacing: -0.03em">15+</p>
+          <p style="margin: 6px 0 0; font-size: 15px; color: #A1A1AA">marcas que confían en nosotros</p>
+        </div>
+        <div style="background: #0B0B0D; padding: 28px 28px">
+          <p style="margin: 0; font-size: 40px; font-weight: 600; letter-spacing: -0.03em">+12 años</p>
+          <p style="margin: 6px 0 0; font-size: 15px; color: #A1A1AA">de experiencia del equipo</p>
+        </div>
+        <div style="background: #0B0B0D; padding: 28px 28px">
+          <p style="margin: 0; font-size: 40px; font-weight: 600; letter-spacing: -0.03em">&lt;2 h</p>
+          <p style="margin: 6px 0 0; font-size: 15px; color: #A1A1AA">tiempo de respuesta</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLIENTES ============ -->
+  <section aria-labelledby="clientes-titulo" style="background: #FFFFFF; border-bottom: 1px solid #E4E4E7">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 56px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+      <h2 id="clientes-titulo" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B; text-align: center">Han confiado en nosotros</h2>
+      <div class="de-marquee" style="position: relative; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0%, #000 12%, #000 88%, transparent 100%)">
+      <div class="de-track" style="display: flex; width: max-content">
+      <ul style="list-style: none; margin: 0; padding: 0 72px 0 0; display: flex; align-items: center; gap: 72px">
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-latam.png}}" alt="LATAM Investments" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-goldenwest.png}}" alt="Golden West" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-aravena.png}}" alt="Aravena &amp; Cea" style="max-width: 160px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-sanzai.png}}" alt="SanZai" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-skylook.png}}" alt="Skylook" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mandala.png}}" alt="Mandala Films" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mangata.png}}" alt="Mangata" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-rednativa.png}}" alt="Red Nativa" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-zeenply.png}}" alt="Zeenply" style="max-width: 130px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-containersya.png}}" alt="Containers Ya!" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-hermes.png}}" alt="Hermes Plataforma" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-eva.png}}" alt="EVA Plataforma" style="max-width: 128px; max-height: 42px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-solarmym.png}}" alt="Solarmym" style="max-width: 160px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-more.png}}" alt="More Containers" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-zarey.png}}" alt="Zarey Consultores" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mgm.png}}" alt="MGM Auditores" style="max-width: 96px; max-height: 36px; width: auto; height: auto; opacity: 0.85"></li>
+      </ul>
+      <ul aria-hidden="true" style="list-style: none; margin: 0; padding: 0 72px 0 0; display: flex; align-items: center; gap: 72px">
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-latam.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-goldenwest.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-aravena.png}}" alt="" style="max-width: 160px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-sanzai.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-skylook.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mandala.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mangata.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-rednativa.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-zeenply.png}}" alt="" style="max-width: 130px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-containersya.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-hermes.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-eva.png}}" alt="" style="max-width: 128px; max-height: 42px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-solarmym.png}}" alt="" style="max-width: 160px; max-height: 40px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-more.png}}" alt="" style="max-width: 150px; max-height: 44px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-zarey.png}}" alt="" style="max-width: 150px; max-height: 48px; width: auto; height: auto; opacity: 0.85"></li>
+        <li style="height: 72px; display: flex; align-items: center; justify-content: center"><img src="{{IMG:de-mgm.png}}" alt="" style="max-width: 96px; max-height: 36px; width: auto; height: auto; opacity: 0.85"></li>
+      </ul>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICIOS ============ -->
+  <section id="servicios" aria-labelledby="servicios-titulo" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+        <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 16px">
+          <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Servicios</p>
+          <h2 id="servicios-titulo" style="margin: 0; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em">La energía que tu marca necesita.</h2>
+        </div>
+        <p style="margin: 0; flex: 0 1 400px; font-size: 18px; line-height: 1.55; color: #52525B">Un solo equipo para la marca, la publicidad y el sitio web. Todo conectado, con una estrategia en común.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px">
+        <!-- 01 -->
+        <article class="de-card" style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border-radius: 24px; background: #F4F4F5; min-height: 380px; box-sizing: border-box; position: relative; overflow: hidden">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 220px; height: 220px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <span class="de-icon" style="display: inline-flex; width: 52px; height: 52px; border-radius: 14px; background: #0B0B0D; color: #FFFFFF; align-items: center; justify-content: center">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15.7 21.3a1 1 0 0 1-1.4 0l-1.6-1.6a1 1 0 0 1 0-1.4l5.6-5.6a1 1 0 0 1 1.4 0l1.6 1.6a1 1 0 0 1 0 1.4z"></path><path d="M18 13l-1.4-6.9a1 1 0 0 0-.7-.8L3.2 2a1 1 0 0 0-1.2 1.2l3.4 12.7a1 1 0 0 0 .8.7L13 18"></path><path d="M2.3 2.3l7.3 7.3"></path><circle cx="11" cy="11" r="2"></circle></svg>
+            </span>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">01</span>
+          </div>
+          <h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Branding y dirección de arte</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Creamos marcas con identidad propia: logo, paleta, tipografía y un manual para usarla bien en todas partes.</p>
+          <ul style="list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Identidad visual</li>
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Manual de marca</li>
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Motion</li>
+          </ul>
+          <a href="/branding/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; text-decoration: none; color: inherit">Ver servicio <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+        </article>
+        <!-- 02 -->
+        <article class="de-card" style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border-radius: 24px; background: #F4F4F5; min-height: 380px; box-sizing: border-box; position: relative; overflow: hidden">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 220px; height: 220px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <div style="position: relative; display: flex; justify-content: space-between; align-items: center">
+            <span class="de-icon" style="display: inline-flex; width: 52px; height: 52px; border-radius: 14px; background: #0B0B0D; color: #FFFFFF; align-items: center; justify-content: center">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg>
+            </span>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">02</span>
+          </div>
+          <h3 style="position: relative; margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Publicidad digital y SEO</h3>
+          <p style="position: relative; margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Campañas en Google y redes sociales que llegan a quien te compra, y posicionamiento para que te encuentren solos.</p>
+          <ul style="position: relative; list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Google Ads</li>
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Meta Ads</li>
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">SEO</li>
+          </ul>
+          <a href="/publicidad-digital/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; text-decoration: none; color: inherit">Ver servicio <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+        </article>
+        <!-- 03 -->
+        <article class="de-card" style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border-radius: 24px; background: #F4F4F5; min-height: 380px; box-sizing: border-box; position: relative; overflow: hidden">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 220px; height: 220px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <span class="de-icon" style="display: inline-flex; width: 52px; height: 52px; border-radius: 14px; background: #0B0B0D; color: #FFFFFF; align-items: center; justify-content: center">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path></svg>
+            </span>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">03</span>
+          </div>
+          <h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Diseño web y apps (UX/UI)</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Sitios y aplicaciones rápidos, claros y pensados para que el visitante te contacte o compre.</p>
+          <ul style="list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Sitios web</li>
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Apps</li>
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Experiencia de usuario</li>
+          </ul>
+          <a href="/diseno-web/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; text-decoration: none; color: inherit">Ver servicio <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+        </article>
+        <!-- 04 -->
+        <article class="de-card" style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border-radius: 24px; background: #F4F4F5; min-height: 380px; box-sizing: border-box; position: relative; overflow: hidden">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 220px; height: 220px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <span class="de-icon" style="display: inline-flex; width: 52px; height: 52px; border-radius: 14px; background: #0B0B0D; color: #FFFFFF; align-items: center; justify-content: center">
+              <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+            </span>
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">04</span>
+          </div>
+          <h3 style="margin: 0; font-size: 24px; font-weight: 600; letter-spacing: -0.02em">Email marketing y contenido</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Correos y contenido que fidelizan a tus clientes y los llevan, paso a paso, hasta la compra.</p>
+          <ul style="list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px">
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Newsletters</li>
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Embudos de venta</li>
+            <li style="padding: 6px 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E4E4E7">Redes sociales</li>
+          </ul>
+          <a href="/email-marketing/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 15px; font-weight: 600; text-decoration: none; color: inherit">Ver servicio <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CASOS (oscuro) ============ -->
+  <section id="casos" aria-labelledby="casos-titulo" style="background: #0B0B0D; color: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+        <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 16px">
+          <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Casos de éxito</p>
+          <h2 id="casos-titulo" style="margin: 0; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em">Resultados, no promesas.</h2>
+        </div>
+        <a href="/casos/" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.28); text-decoration: none; font-size: 15px; font-weight: 500">Ver todos los casos
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+        <article style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #17171B; border: 1px solid rgba(255,255,255,0.08)">
+          <img src="{{IMG:de-latam-portada.webp}}" alt="Portada del brandbook de LATAM Investments" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 49.6993% 38.6606%; object-view-box: inset(18.5223% 30.6492% 29.3877% 30.2828%)">
+          <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+            <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A1A1AA; letter-spacing: 0.04em">LATAM INVESTMENTS · BRANDING + WEB</p>
+            <p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em; background: linear-gradient(90deg, #FF8FC7, #C9A2FF); -webkit-background-clip: text; background-clip: text; color: transparent">Nueva identidad</p>
+            <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #D4D4D8">Identidad visual, manual de marca y sitio web para una firma de inversiones que quería proyectar crecimiento y confianza.</p>
+          </div>
+        </article>
+        <article style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #17171B; border: 1px solid rgba(255,255,255,0.08)">
+          <img src="{{IMG:de-eva-emails.webp}}" alt="Campañas de email de Plataforma EVA" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+          <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+            <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A1A1AA; letter-spacing: 0.04em">PLATAFORMA EVA · ESTRATEGIA + EMAIL + SEO</p>
+            <p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em; background: linear-gradient(90deg, #C9A2FF, #8FD3FF); -webkit-background-clip: text; background-clip: text; color: transparent">Marketing 360°</p>
+            <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #D4D4D8">Estrategia de marca, contenidos, campañas de email, SEO y merchandising para un software de cumplimiento ambiental.</p>
+          </div>
+        </article>
+        <article style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #17171B; border: 1px solid rgba(255,255,255,0.08)">
+          <img src="{{IMG:de-more-portada.webp}}" alt="Portada del brandbook de More Containers" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+          <div style="padding: 28px; display: flex; flex-direction: column; gap: 14px">
+            <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A1A1AA; letter-spacing: 0.04em">MORE CONTAINERS · BRANDING + WEB</p>
+            <p style="margin: 0; font-size: 44px; font-weight: 600; letter-spacing: -0.03em; background: linear-gradient(90deg, #8FD3FF, #FF8FC7); -webkit-background-clip: text; background-clip: text; color: transparent">Marca sólida</p>
+            <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #D4D4D8">Identidad visual, manual de marca y sitio web para una empresa de contenedores marítimos con presencia en toda América.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESO ============ -->
+  <section id="proceso" aria-labelledby="proceso-titulo" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 32px 80px; box-sizing: border-box; display: flex; flex-direction: column; gap: 56px">
+      <div style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
+        <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Cómo trabajamos</p>
+        <h2 id="proceso-titulo" style="margin: 0; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; font-weight: 600; letter-spacing: -0.04em">De la idea a los resultados, en 4 pasos.</h2>
+      </div>
+      <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border-top: 1px solid #0B0B0D">
+        <li style="padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">01</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Diagnóstico gratuito</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Revisamos tu marca, tu sitio y tus campañas, y te damos recomendaciones sin compromiso.</p>
+        </li>
+        <li style="padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">02</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Estrategia</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Definimos objetivos, público, canales y presupuesto. Todo por escrito, con metas medibles.</p>
+        </li>
+        <li style="padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">03</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Diseño y ejecución</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Creamos la marca, el sitio o las campañas, y los lanzamos contigo.</p>
+        </li>
+        <li style="padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 12px">
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">04</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Medición y mejora</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Cada mes recibes un reporte claro y ajustamos lo que haga falta para rendir más.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIO / NOSOTROS ============ -->
+  <section id="nosotros" aria-label="Sobre nosotros" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 40px 32px 120px; box-sizing: border-box">
+      <figure style="margin: 0; padding: clamp(32px, 5vw, 72px); border-radius: 32px; background: #F4F4F5; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; position: relative; overflow: hidden">
+        <div aria-hidden="true" style="position: absolute; right: -120px; bottom: -120px; width: 340px; height: 340px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(80px); opacity: 0.5"></div>
+        <svg aria-hidden="true" width="56" height="56" viewBox="0 0 24 24" fill="#0B0B0D" style="position: relative; flex: 0 0 auto"><path d="M9.5 6C6.5 6 4 8.5 4 11.5V18h6v-6H7c0-1.7 1.3-3 3-3V6h-.5zm9 0C15.5 6 13 8.5 13 11.5V18h6v-6h-3c0-1.7 1.3-3 3-3V6h-.5z"></path></svg>
+        <div style="position: relative; flex: 1 1 520px; display: flex; flex-direction: column; gap: 28px">
+          <blockquote style="margin: 0; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.3; font-weight: 500; letter-spacing: -0.02em">Creemos que una buena marca no solo se ve bien: se entiende, se recuerda y vende. Por eso cada proyecto parte por la estrategia y termina en resultados que se pueden medir.</blockquote>
+          <figcaption style="display: flex; align-items: center; gap: 14px">
+            <span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 50%; background: #D4D4D8"></span>
+            <span style="display: flex; flex-direction: column"><span style="font-size: 16px; font-weight: 600">Equipo Digital Energy</span>
+              <span style="font-size: 14px; color: rgb(82, 82, 91)">Profesionales con +12 años creando marcas consistentes, campañas y sitios web.</span>
+            </span>
+          </figcaption>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO (oscuro) ============ -->
+  <section id="contacto" aria-labelledby="contacto-titulo" style="position: relative; background: #0B0B0D; color: #FFFFFF; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 1px, transparent 1px, transparent 240px)">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 120px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 64px">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+        <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Contacto</p>
+        <h2 id="contacto-titulo" style="margin: 0; font-size: clamp(40px, 5.4vw, 72px); line-height: 1; font-weight: 600; letter-spacing: -0.045em">¿Tienes un proyecto en mente? <span style="background: linear-gradient(90deg, #FF8FC7, #C9A2FF 45%, #8FD3FF); -webkit-background-clip: text; background-clip: text; color: transparent">Conversemos.</span></h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #A1A1AA; max-width: 460px">Agenda un diagnóstico gratuito de 30 minutos. Te respondemos en menos de 2 horas, de 9:00 a 17:00.</p>
+        <div style="display: flex; flex-direction: column; gap: 12px; padding-top: 8px">
+          <a href="https://wa.me/56940780495" target="_blank" rel="noopener" style="display: inline-flex; align-self: flex-start; align-items: center; gap: 12px; min-height: 52px; padding: 0 22px; border-radius: 999px; background: #25D366; color: #0B0B0D; text-decoration: none; font-weight: 600; font-size: 16px">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+            Escríbenos por WhatsApp
+          </a>
+          <a href="mailto:info@digitalenergy.cl" style="display: inline-flex; align-items: center; gap: 12px; min-height: 44px; text-decoration: none; color: #D4D4D8; font-size: 16px">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+            info@digitalenergy.cl
+          </a>
+          <p style="margin: 0; display: inline-flex; align-items: center; gap: 12px; color: #D4D4D8; font-size: 16px">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+            Viña del Mar, Chile
+          </p>
+        </div>
+      </div>
+
+      <form class="de-form" novalidate aria-label="Formulario de contacto" style="flex: 1 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 36px; border-radius: 28px; background: #17171B; border: 1px solid rgba(255,255,255,0.1); box-sizing: border-box">
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8">Nombre
+          <input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre" style="min-height: 50px; padding: 0 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: #0B0B0D; color: #FFFFFF; font-size: 16px">
+        </label>
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8">Empresa
+          <input type="text" name="empresa" placeholder="Nombre de tu empresa" style="min-height: 50px; padding: 0 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: #0B0B0D; color: #FFFFFF; font-size: 16px">
+        </label>
+        <label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8">Correo electrónico
+          <input type="email" name="email" required placeholder="nombre@empresa.cl" style="min-height: 50px; padding: 0 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: #0B0B0D; color: #FFFFFF; font-size: 16px">
+        </label>
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8">¿Qué necesitas?
+          <select name="servicio" style="min-height: 50px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: #0B0B0D; color: #FFFFFF; font-size: 16px">
+            <option>Branding</option>
+            <option>Publicidad digital y SEO</option>
+            <option>Sitio web o app</option>
+            <option>Email marketing y contenido</option>
+            <option>Aún no lo sé</option>
+          </select>
+        </label>
+        <label style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8">Presupuesto mensual
+          <select name="presupuesto" style="min-height: 50px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: #0B0B0D; color: #FFFFFF; font-size: 16px">
+            <option>$300.000 – $500.000</option>
+            <option>$600.000 – $900.000</option>
+            <option>Más de $1.000.000</option>
+            <option>Prefiero conversarlo</option>
+          </select>
+        </label>
+        <label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #D4D4D8">Cuéntanos de tu proyecto
+          <textarea name="mensaje" rows="4" placeholder="¿Qué te gustaría lograr?" style="padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.16); background: #0B0B0D; color: #FFFFFF; font-size: 16px; resize: vertical"></textarea>
+        </label>
+        <button type="submit" style="grid-column: 1 / -1; min-height: 56px; border: 0; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; font-size: 16px; font-weight: 600; cursor: pointer">Enviar y agendar diagnóstico</button>
+        <p class="de-form-msg" role="status" aria-live="polite"></p>
+        <p style="grid-column: 1 / -1; margin: 0; font-size: 13px; color: #A1A1AA; text-align: center">Sin compromiso. Tus datos solo se usan para responderte.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ PIE ============ -->
+  <footer style="background: #0B0B0D; color: #FFFFFF; border-top: 1px solid rgba(255,255,255,0.1)">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <span style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em">Digital Energy</span>
+        <span aria-hidden="true" style="width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #FFFFFF 0%, rgba(255,255,255,0) 38%), conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7)"></span>
+      </div>
+      <nav aria-label="Pie de página" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px">
+        <a href="#servicios" style="text-decoration: none; color: #A1A1AA">Servicios</a>
+        <a href="#casos" style="text-decoration: none; color: #A1A1AA">Casos</a>
+        <a href="#proceso" style="text-decoration: none; color: #A1A1AA">Cómo trabajamos</a>
+        <a href="#contacto" style="text-decoration: none; color: #A1A1AA">Trabaja con nosotros</a>
+      </nav>
+      <div style="display: flex; gap: 10px">
+        <a href="#contacto" aria-label="Instagram" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6"></circle></svg>
+        </a>
+        <a href="#contacto" aria-label="LinkedIn" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-4a2 2 0 0 1 4 0v4"></path><path d="M12 10v7"></path></svg>
+        </a>
+        <a href="#contacto" aria-label="Facebook" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"></path></svg>
+        </a>
+      </div>
+      <p style="flex: 1 1 100%; margin: 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #A1A1AA">© 2026 Digital Energy · Agencia de diseño y marketing digital · Viña del Mar, Chile</p>
+    </div>
+  </footer>
+</div>
+<script>
+(function(){
+  var b=document.querySelector('.de-site .de-menu-btn'),p=document.getElementById('de-menu-panel');
+  if(!b||!p)return;
+  function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');
+    var c=b.querySelector('.de-ico-close'),n=b.querySelector('.de-ico-open');if(c)c.hidden=!o;if(n)n.hidden=o;}
+  b.addEventListener('click',function(){set(p.hidden);});
+  p.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+})();
+
+(function(){
+  var g=document.getElementById('de-orb-group'),o=document.getElementById('de-orb');if(!g||!o)return;
+  var bs=[1,2,3,4].map(function(i){return document.querySelector('[data-orb="'+i+'"]');});
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var raf=0;function r(n){return Math.round(n*100)/100;}
+  function upd(){raf=0;var k=Math.min(window.scrollY||document.documentElement.scrollTop||0,1400);
+    g.style.transform='translate3d(0,'+r(Math.min(k*0.18,220))+'px,0) rotate('+r(k*0.07)+'deg) scale('+r(1+k/2200)+')';
+    g.style.filter='url(#de-agua) saturate('+r(Math.max(0.45,1.6-k/900))+') hue-rotate('+r(Math.min(k*0.012,16))+'deg)';
+    o.style.opacity=r(Math.max(0.35,1-k/2600));
+    if(bs[0])bs[0].style.transform='translate('+r(-k*0.08)+'px,'+r(-k*0.05)+'px)';
+    if(bs[1])bs[1].style.transform='translate('+r(k*0.09)+'px,'+r(k*0.03)+'px)';
+    if(bs[2])bs[2].style.transform='translate('+r(k*0.03)+'px,'+r(-k*0.09)+'px)';
+    if(bs[3])bs[3].style.transform='scale('+r(1+k/1500)+')';}
+  window.addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(upd);},{passive:true});upd();
+})();
+
+(function(){
+  var ID='{{CF7_ID}}';
+  document.querySelectorAll('.de-site form.de-form').forEach(function(f){
+    var msg=f.querySelector('.de-form-msg'),btn=f.querySelector('button[type=submit]');
+    f.addEventListener('submit',function(e){e.preventDefault();
+      if(!f.reportValidity())return;
+      var fd=new FormData(f),sv=[].map.call(f.querySelectorAll('.de-chip[aria-pressed="true"]'),function(c){return c.textContent.trim();});
+      if(sv.length)fd.set('servicio',sv.join(', '));
+      fd.set('_wpcf7',ID);fd.set('_wpcf7_unit_tag','wpcf7-f'+ID+'-o1');fd.set('_wpcf7_locale','es_CL');fd.set('_wpcf7_container_post','0');
+      btn.disabled=true;msg.className='de-form-msg';msg.textContent='Enviando…';
+      fetch('/wp-json/contact-form-7/v1/contact-forms/'+ID+'/feedback',{method:'POST',body:fd})
+        .then(function(r){return r.json();})
+        .then(function(d){if(d.status==='mail_sent'){msg.className='de-form-msg ok';msg.textContent='¡Gracias! Recibimos tu mensaje y te responderemos en menos de 2 horas.';f.reset();
+            f.querySelectorAll('.de-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});}
+          else{msg.className='de-form-msg err';msg.textContent=d.message||'No pudimos enviar el mensaje. Escríbenos por WhatsApp o a info@digitalenergy.cl.';}})
+        .catch(function(){msg.className='de-form-msg err';msg.textContent='No pudimos enviar el mensaje. Escríbenos por WhatsApp o a info@digitalenergy.cl.';})
+        .finally(function(){btn.disabled=false;});
+    });
+  });
+})();
+</script>
+</div>

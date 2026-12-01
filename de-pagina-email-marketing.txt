@@ -1,0 +1,287 @@
+<div class="de-site">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0D}
+a{color:#FFFFFF}a:hover{color:#D8C8FF}
+input,select,textarea,button{font-family:inherit}
+@keyframes de-girar{to{transform:rotate(360deg)}}
+@keyframes de-latir{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.12);opacity:.8}}
+.de-gas{animation:de-girar 28s linear infinite}
+.de-gas-2{animation:de-latir 9s ease-in-out infinite}
+.de-card{transition:background-color .35s ease,color .35s ease,transform .35s ease}
+.de-card:hover{background-color:#0B0B0D !important;color:#FFFFFF;transform:translateY(-4px)}
+.de-card > *{position:relative;z-index:1}
+.de-card > .de-glow{position:absolute;z-index:0;transition:opacity .45s ease}
+.de-card:hover .de-glow{opacity:.55 !important}
+.de-card:hover p,.de-card:hover span{color:#A1A1AA !important}
+.de-faq summary{list-style:none;cursor:pointer}
+.de-faq summary::-webkit-details-marker{display:none}
+.de-faq .de-faq-ico{transition:transform .3s ease;flex:0 0 auto}
+.de-faq[open] .de-faq-ico{transform:rotate(45deg)}
+.de-link-dark{color:#0B0B0D !important}
+.de-link-dark:hover{color:#6D28D9 !important}
+.de-menu-btn{display:none}
+.de-menu-panel a{display:flex;align-items:center;min-height:56px;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#FFFFFF;font-size:20px;font-weight:500}
+@media (min-width: 641px){.de-menu-panel{display:none !important}}
+@media (prefers-reduced-motion: reduce){.de-gas,.de-gas-2{animation:none !important}.de-card{transition:none}.de-card:hover{transform:none}}
+@media (max-width: 640px){
+header,section > div,footer > div{padding-left:20px !important;padding-right:20px !important}
+header{padding-top:18px !important;padding-bottom:18px !important}
+nav[aria-label="Principal"]{display:none !important}
+.de-menu-btn{display:inline-flex !important}
+section > div{padding-top:64px !important;padding-bottom:64px !important}
+section.de-hero > div{padding-top:24px !important;padding-bottom:56px !important}
+.de-hero-ctas a{flex:1 1 100%;justify-content:center}
+.de-card{min-height:0 !important;padding:24px !important}
+form{grid-template-columns:minmax(0,1fr) !important;padding:22px !important}
+form label,form fieldset{grid-column:1 / -1 !important}
+.de-cta-band{padding:36px 24px !important;border-radius:24px !important}
+}
+</style>
+<style>
+/* Aislamiento del diseño frente a los estilos del tema */
+body.elementor-template-canvas{margin:0;background:#0B0B0D}
+.de-site{-webkit-font-smoothing:antialiased;line-height:1.5}
+.de-site *,.de-site *::before,.de-site *::after{box-sizing:border-box}
+.de-site :is(h1,h2,h3,h4,p,li,span,label,legend,blockquote,figcaption,small,summary,dt,dd){font-family:inherit;color:inherit;text-transform:none}
+.de-site :is(h1,h2,h3,h4){font-weight:600}
+.de-site a{text-decoration:none}
+.de-site img{max-width:100%;height:auto}
+.de-site button,.de-site input,.de-site select,.de-site textarea{font-family:inherit;letter-spacing:normal;text-transform:none;box-shadow:none}
+.de-site input::placeholder,.de-site textarea::placeholder{color:#71717A;opacity:1}
+.de-site ul,.de-site ol{margin-left:0}
+.de-site .de-menu-panel[hidden]{display:none !important}
+.de-site [hidden]{display:none !important}
+.de-site .de-chip{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:transparent;color:#D4D4D8;font-size:15px;font-weight:500;cursor:pointer}
+.de-site .de-chip[aria-pressed="true"]{border-color:#C9A2FF;background:rgba(201,162,255,0.18);color:#FFFFFF;font-weight:600}
+.de-site .de-filter{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #D4D4D8;background:#FFFFFF;color:#0B0B0D;font-size:15px;font-weight:500;cursor:pointer}
+.de-site .de-filter[aria-pressed="true"]{border-color:#0B0B0D;background:#0B0B0D;color:#FFFFFF;font-weight:600}
+.de-site .de-form-msg{grid-column:1 / -1;margin:0;font-size:15px;text-align:center}
+.de-site .de-form-msg.ok{color:#86EFAC}.de-site .de-form-msg.err{color:#FCA5A5}
+.de-site :focus-visible{outline:2px solid #C9A2FF;outline-offset:3px}
+</style>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #0B0B0D; background: #FFFFFF; width: 100%; overflow: hidden">
+
+  <section class="de-hero" style="position: relative; overflow: hidden; background: #0B0B0D; color: #FFFFFF; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 240px)">
+    <div aria-hidden="true" style="position: absolute; right: -120px; top: 40px; width: 560px; height: 560px; pointer-events: none"><div class="de-gas" style="position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(80px); opacity: 0.45"></div><div class="de-gas-2" style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 70%); filter: blur(30px)"></div></div>
+    <div style="position: relative"><header style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+      <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF" aria-label="Digital Energy, ir al inicio"><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.02em">Digital Energy</span><span aria-hidden="true" style="width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #FFFFFF 0%, rgba(255,255,255,0) 38%), conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7)"></span></a>
+      <button type="button" class="de-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="de-menu-panel" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.22); background: transparent; color: #FFFFFF; align-items: center; justify-content: center; cursor: pointer; padding: 0">
+        <span class="de-ico-close" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></span>
+        <span class="de-ico-open"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16"></path><path d="M4 16h16"></path></svg></span>
+      </button>
+      <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px">
+        <a href="/#servicios" aria-current="page" style="text-decoration: none; color: #FFFFFF">Servicios</a>
+        <a href="/casos/" style="text-decoration: none; color: #D4D4D8">Casos</a>
+        <a href="/#proceso" style="text-decoration: none; color: #D4D4D8">Cómo trabajamos</a>
+        <a href="/contacto/" style="text-decoration: none; color: #D4D4D8">Contacto</a>
+        <a href="/contacto/" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; font-weight: 600">Agenda una reunión</a>
+      </nav>
+      <nav id="de-menu-panel" hidden class="de-menu-panel" aria-label="Menú móvil" style="flex: 1 1 100%; display: flex; flex-direction: column; padding: 8px 0 20px">
+          <a href="/">Inicio</a>
+          <a href="/#servicios">Servicios</a>
+          <a href="/casos/">Casos</a>
+          <a href="/contacto/">Contacto</a>
+          <a href="/contacto/" style="margin-top: 20px; justify-content: center; border: 0; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; font-size: 16px; font-weight: 600">Agenda una reunión</a>
+        </nav>
+    </header></div>
+    <div style="position: relative; max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 40px 32px 110px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 56px">
+      <div style="flex: 1 1 600px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+        <nav aria-label="Ruta de navegación"><ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px"><li><a href="/" style="color: #A1A1AA; text-decoration: none">Inicio</a></li><li aria-hidden="true" style="color: #52525B">/</li><li><a href="/#servicios" style="color: #A1A1AA; text-decoration: none">Servicios</a></li><li aria-hidden="true" style="color: #52525B">/</li><li aria-current="page" style="color: #FFFFFF">Email marketing y contenido</li></ol></nav>
+        <div style="display: flex; align-items: center; gap: 14px">
+          <span style="display: inline-flex; width: 52px; height: 52px; border-radius: 14px; background: #FFFFFF; color: #0B0B0D; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg></span>
+          <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Servicio 04 · Email marketing y contenido</p>
+        </div>
+        <h1 style="margin: 0; font-size: clamp(44px, 6.2vw, 84px); line-height: 1; font-weight: 600; letter-spacing: -0.045em">Contenido que fideliza y correos que venden.</h1>
+        <p style="margin: 0; max-width: 580px; font-size: 20px; line-height: 1.5; color: #A1A1AA">Creamos el contenido de tus redes y tus campañas de email, y armamos embudos automáticos que acompañan a tus clientes hasta la compra.</p>
+        <div class="de-hero-ctas" style="display: flex; flex-wrap: wrap; gap: 14px; padding-top: 6px">
+          <a href="/contacto/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; text-decoration: none; font-size: 16px; font-weight: 600">Agenda un diagnóstico gratis <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+          <a href="/casos/" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.28); color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 500">Ver casos de éxito</a>
+        </div>
+      </div>
+      <aside aria-labelledby="ideal-titulo" style="flex: 0 1 400px; min-width: 0; padding: 30px; border-radius: 24px; background: rgba(23,23,27,0.7); border: 1px solid rgba(255,255,255,0.12); backdrop-filter: blur(14px); display: flex; flex-direction: column; gap: 18px">
+        <h2 id="ideal-titulo" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Ideal para</h2>
+        <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px"><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #E4E4E7"><span style="flex: 0 0 auto; display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,0.1); align-items: center; justify-content: center; color: #C9A2FF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Marcas con una base de clientes que no aprovechan</li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #E4E4E7"><span style="flex: 0 0 auto; display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,0.1); align-items: center; justify-content: center; color: #C9A2FF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Negocios que publican en redes sin una estrategia</li><li style="display: flex; gap: 12px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #E4E4E7"><span style="flex: 0 0 auto; display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,0.1); align-items: center; justify-content: center; color: #C9A2FF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>Tiendas online que quieren recuperar ventas perdidas</li></ul>
+      </aside>
+    </div>
+  </section>
+
+  <section aria-labelledby="incluye-titulo" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 110px 32px; display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+        <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Qué incluye</p><h2 id="incluye-titulo" style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; font-weight: 600; letter-spacing: -0.04em">Todo lo que necesitas, en un solo equipo.</h2></div>
+        <p style="margin: 0; flex: 0 1 380px; font-size: 18px; line-height: 1.55; color: #52525B">Armamos el alcance según tu etapa y tu presupuesto. Puedes contratar el servicio completo o solo una parte.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px"><article class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 30px; border-radius: 22px; background: #F4F4F5; min-height: 220px; box-sizing: border-box">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 200px; height: 200px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">01</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Estrategia de contenidos</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Qué decir, a quién y en qué canal, alineado con tus objetivos comerciales.</p>
+        </article><article class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 30px; border-radius: 22px; background: #F4F4F5; min-height: 220px; box-sizing: border-box">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 200px; height: 200px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">02</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Calendario editorial</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Planificación mensual de publicaciones para mantener constancia.</p>
+        </article><article class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 30px; border-radius: 22px; background: #F4F4F5; min-height: 220px; box-sizing: border-box">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 200px; height: 200px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">03</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Piezas para redes</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Diseño de posts, historias y carruseles con la identidad de tu marca.</p>
+        </article><article class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 30px; border-radius: 22px; background: #F4F4F5; min-height: 220px; box-sizing: border-box">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 200px; height: 200px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">04</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Newsletters</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Correos periódicos que mantienen a tu marca presente y generan visitas.</p>
+        </article><article class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 30px; border-radius: 22px; background: #F4F4F5; min-height: 220px; box-sizing: border-box">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 200px; height: 200px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">05</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Automatizaciones</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Correos de bienvenida, carrito abandonado y recompra que trabajan solos.</p>
+        </article><article class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 30px; border-radius: 22px; background: #F4F4F5; min-height: 220px; box-sizing: border-box">
+          <div class="de-glow" aria-hidden="true" style="position: absolute; right: -80px; top: -80px; width: 200px; height: 200px; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(50px); opacity: 0; pointer-events: none"></div>
+          <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52525B">06</span>
+          <h3 style="margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.02em">Embudos de venta</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #52525B">Secuencias que llevan a un contacto desde el primer interés hasta la compra.</p>
+        </article></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="proceso-titulo" style="background: #0B0B0D; color: #FFFFFF; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.06) 0px, rgba(255,255,255,0.06) 1px, transparent 1px, transparent 240px)">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 110px 32px; display: flex; flex-direction: column; gap: 48px">
+      <div style="display: flex; flex-direction: column; gap: 16px; max-width: 720px"><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Cómo lo hacemos</p><h2 id="proceso-titulo" style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; font-weight: 600; letter-spacing: -0.04em">Un proceso claro, sin sorpresas.</h2></div>
+      <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); border-top: 1px solid rgba(255,255,255,0.2)"><li style="padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 12px">
+          <span style="display: inline-flex; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.22); align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FFFFFF">01</span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.02em">Diagnóstico</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #A1A1AA">Revisamos tus redes, tu base de contactos y lo que ya has hecho.</p>
+        </li><li style="padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 12px">
+          <span style="display: inline-flex; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.22); align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FFFFFF">02</span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.02em">Estrategia y calendario</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #A1A1AA">Definimos pilares de contenido, frecuencia y campañas del mes.</p>
+        </li><li style="padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 12px">
+          <span style="display: inline-flex; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.22); align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FFFFFF">03</span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.02em">Producción</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #A1A1AA">Diseñamos y escribimos las piezas, y las programamos.</p>
+        </li><li style="padding: 28px 28px 8px 0; display: flex; flex-direction: column; gap: 12px">
+          <span style="display: inline-flex; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.22); align-items: center; justify-content: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FFFFFF">04</span>
+          <h3 style="margin: 0; font-size: 21px; font-weight: 600; letter-spacing: -0.02em">Medición</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #A1A1AA">Analizamos aperturas, clics y ventas para mejorar el mes siguiente.</p>
+        </li></ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="caso-titulo" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 110px 32px 0; display: flex; flex-direction: column; gap: 40px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Caso relacionado</p><h2 id="caso-titulo" style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; font-weight: 600; letter-spacing: -0.04em">Así se ve en la práctica.</h2></div>
+        <a href="/casos/" class="de-link-dark" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; font-size: 16px; font-weight: 600; text-decoration: none">Ver todos los casos <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+      </div>
+      <article style="display: flex; flex-wrap: wrap; border-radius: 28px; overflow: hidden; background: #0B0B0D; color: #FFFFFF">
+        <img src="{{IMG:de-eva-emails.webp}}" alt="Campañas de email de Plataforma EVA" style="flex: 1 1 480px; min-width: 0; min-height: 360px; object-fit: cover; display: block">
+        <div style="flex: 1 1 420px; padding: 48px; display: flex; flex-direction: column; gap: 18px; justify-content: center">
+          <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.06em; color: #A1A1AA">PLATAFORMA EVA · EMAIL MARKETING Y CONTENIDO</p>
+          <p style="margin: 0; font-size: 56px; font-weight: 600; letter-spacing: -0.03em; background: linear-gradient(90deg, #FF8FC7, #C9A2FF 45%, #8FD3FF); -webkit-background-clip: text; background-clip: text; color: transparent">7 campañas</p>
+          <p style="margin: 0; font-size: 18px; line-height: 1.55; color: #D4D4D8">Un funnel con flujo automatizado en Mailchimp y campañas de email en español y portugués, que llevan cada contacto hacia una demo de la plataforma.</p>
+          <a href="/casos/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; text-decoration: none; font-weight: 600">Leer el caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="inversion-titulo" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 110px 32px 0">
+      <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center; padding: 48px; border-radius: 28px; border: 1px solid #E4E4E7">
+        <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 14px">
+          <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Inversión</p>
+          <h2 id="inversion-titulo" style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">Planes a la medida de tu negocio.</h2>
+          <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #52525B">Cada propuesta se arma según tus objetivos. El diagnóstico inicial es gratuito y sin compromiso.</p>
+        </div>
+        <div style="flex: 0 1 340px; display: flex; flex-direction: column; gap: 14px">
+          <p style="margin: 0; font-size: 28px; font-weight: 600; letter-spacing: -0.02em">Planes a la medida</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #52525B">Definimos frecuencia, canales y piezas según tus objetivos.</p>
+          <a href="/contacto/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #0B0B0D; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600">Cotiza tu proyecto <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-titulo" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 110px 32px; display: flex; flex-wrap: wrap; gap: 48px">
+      <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
+        <p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #52525B">Dudas</p>
+        <h2 id="faq-titulo" style="margin: 0; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; font-weight: 600; letter-spacing: -0.04em">Preguntas frecuentes</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #52525B">¿Tienes otra pregunta? <a class="de-link-dark" href="/contacto/">Escríbenos</a>.</p>
+      </div>
+      <div style="flex: 2 1 560px; min-width: 0; border-top: 1px solid #E4E4E7">
+        <details class="de-faq" style="border-bottom: 1px solid #E4E4E7">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 76px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">¿Qué plataforma de email usan? <svg class="de-faq-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <p style="margin: 0; padding: 0 48px 28px 0; font-size: 17px; line-height: 1.6; color: #52525B">Trabajamos con plataformas como Klaviyo y Mailchimp, entre otras. Si ya usas una, trabajamos sobre ella.</p>
+        </details><details class="de-faq" style="border-bottom: 1px solid #E4E4E7">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 76px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">¿Cuántas publicaciones al mes incluye? <svg class="de-faq-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <p style="margin: 0; padding: 0 48px 28px 0; font-size: 17px; line-height: 1.6; color: #52525B">Los planes son a medida: definimos la cantidad de publicaciones según tus objetivos y tu presupuesto.</p>
+        </details><details class="de-faq" style="border-bottom: 1px solid #E4E4E7">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 76px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">¿Necesito tener una base de datos? <svg class="de-faq-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <p style="margin: 0; padding: 0 48px 28px 0; font-size: 17px; line-height: 1.6; color: #52525B">No necesariamente. También te ayudamos a construirla con formularios e incentivos.</p>
+        </details><details class="de-faq" style="border-bottom: 1px solid #E4E4E7">
+          <summary style="display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 76px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">¿Cómo miden los resultados? <svg class="de-faq-ico" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14"></path><path d="M5 12h14"></path></svg></summary>
+          <p style="margin: 0; padding: 0 48px 28px 0; font-size: 17px; line-height: 1.6; color: #52525B">Con la tasa de apertura, los clics, las conversiones y el crecimiento de tu comunidad, en un reporte mensual.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="otros-titulo" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 0 32px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+      <h2 id="otros-titulo" style="margin: 0 12px 0 0; font-size: 18px; font-weight: 600">Otros servicios</h2>
+      <a href="/branding/" class="de-link-dark" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #D4D4D8; text-decoration: none; font-size: 15px">Branding y dirección de arte</a><a href="/publicidad-digital/" class="de-link-dark" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #D4D4D8; text-decoration: none; font-size: 15px">Publicidad digital y SEO</a><a href="/diseno-web/" class="de-link-dark" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid #D4D4D8; text-decoration: none; font-size: 15px">Diseño web y apps</a>
+    </div>
+  </section>
+
+  <section aria-label="Agenda una reunión" style="background: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 0 32px 110px">
+      <div class="de-cta-band" style="position: relative; overflow: hidden; border-radius: 32px; background: #0B0B0D; color: #FFFFFF; padding: 72px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
+        <div aria-hidden="true" style="position: absolute; right: -80px; top: -120px; width: 380px; height: 380px; pointer-events: none"><div class="de-gas" style="position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7); filter: blur(80px); opacity: 0.55"></div><div class="de-gas-2" style="position: absolute; inset: 22%; border-radius: 50%; background: radial-gradient(circle, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 70%); filter: blur(30px)"></div></div>
+        <div style="position: relative; flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px">
+          <h2 style="margin: 0; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.05; font-weight: 600; letter-spacing: -0.04em">¿Listo para darle energía a tu marca?</h2>
+          <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #A1A1AA">Agenda un diagnóstico gratuito de 30 minutos y te decimos por dónde partir.</p>
+        </div>
+        <div class="de-hero-ctas" style="position: relative; display: flex; flex-wrap: wrap; gap: 12px">
+          <a href="/contacto/" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #FFFFFF; color: #0B0B0D; text-decoration: none; font-size: 16px; font-weight: 600">Agenda una reunión <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+          <a href="https://wa.me/56940780495" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 24px; border-radius: 999px; background: #25D366; color: #0B0B0D; text-decoration: none; font-size: 16px; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"></path></svg> WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer style="background: #0B0B0D; color: #FFFFFF">
+    <div style="max-width: 1240px; margin: 0 auto; box-sizing: border-box; padding: 80px 32px 40px; display: flex; flex-wrap: wrap; gap: 48px">
+      <div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 18px">
+        <a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF"><span style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em">Digital Energy</span><span aria-hidden="true" style="width: 19px; height: 19px; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #FFFFFF 0%, rgba(255,255,255,0) 38%), conic-gradient(from 210deg, #FF8FC7, #C9A2FF, #8FD3FF, #B8F1FF, #FF8FC7)"></span></a>
+        <p style="margin: 0; max-width: 320px; font-size: 15px; line-height: 1.55; color: #A1A1AA">Estudio creativo de branding, publicidad digital y diseño web para pymes.</p>
+        <div style="display: flex; gap: 10px"><a href="/contacto/" aria-label="Instagram" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6"></circle></svg></a><a href="/contacto/" aria-label="LinkedIn" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7"></path><path d="M8 7v.01"></path><path d="M12 17v-4a2 2 0 0 1 4 0v4"></path><path d="M12 10v7"></path></svg></a><a href="/contacto/" aria-label="Facebook" style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.18); align-items: center; justify-content: center; color: #FFFFFF"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15z"></path></svg></a></div>
+      </div>
+      <div style="flex: 1 1 200px"><h2 style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Servicios</h2><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px"><li><a href="/branding/" style="text-decoration: none; color: #A1A1AA">Branding y dirección de arte</a></li><li><a href="/publicidad-digital/" style="text-decoration: none; color: #A1A1AA">Publicidad digital y SEO</a></li><li><a href="/diseno-web/" style="text-decoration: none; color: #A1A1AA">Diseño web y apps</a></li><li><a href="/email-marketing/" style="text-decoration: none; color: #A1A1AA">Email marketing y contenido</a></li></ul></div>
+      <div style="flex: 1 1 160px"><h2 style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Agencia</h2><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+        <li><a href="/casos/" style="text-decoration: none; color: #A1A1AA">Casos de éxito</a></li>
+        <li><a href="/#proceso" style="text-decoration: none; color: #A1A1AA">Cómo trabajamos</a></li>
+        <li><a href="/contacto/" style="text-decoration: none; color: #A1A1AA">Trabaja con nosotros</a></li>
+      </ul></div>
+      <div style="flex: 1 1 200px"><h2 style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #A1A1AA">Contacto</h2><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+        <li><a href="mailto:info@digitalenergy.cl" style="text-decoration: none; color: #A1A1AA">info@digitalenergy.cl</a></li>
+        <li><a href="https://wa.me/56940780495" target="_blank" rel="noopener" style="text-decoration: none; color: #A1A1AA">WhatsApp +56 9 4078 0495</a></li>
+        <li style="color: #A1A1AA">Viña del Mar, Chile</li>
+      </ul></div>
+      <p style="flex: 1 1 100%; margin: 0; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.08); font-size: 13px; color: #A1A1AA">© 2026 Digital Energy · Agencia de diseño y marketing digital · Viña del Mar, Chile</p>
+    </div>
+  </footer>
+</div>
+<script>
+(function(){
+  var b=document.querySelector('.de-site .de-menu-btn'),p=document.getElementById('de-menu-panel');
+  if(!b||!p)return;
+  function set(o){p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');
+    var c=b.querySelector('.de-ico-close'),n=b.querySelector('.de-ico-open');if(c)c.hidden=!o;if(n)n.hidden=o;}
+  b.addEventListener('click',function(){set(p.hidden);});
+  p.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+})();
+</script>
+</div>
