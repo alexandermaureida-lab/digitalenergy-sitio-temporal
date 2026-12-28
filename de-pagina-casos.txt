@@ -122,7 +122,7 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px">
         <h2 id="lista-titulo" style="margin: 0; font-size: 28px; font-weight: 600; letter-spacing: -0.02em">Todos los proyectos</h2>
         <div role="group" aria-label="Filtrar por servicio" style="display: flex; flex-wrap: wrap; gap: 8px">
-          <button type="button" class="de-filter" data-cat="Todos" aria-pressed="true">Todos</button><button type="button" class="de-filter" data-cat="Branding" aria-pressed="false">Branding</button><button type="button" class="de-filter" data-cat="Publicidad" aria-pressed="false">Publicidad</button><button type="button" class="de-filter" data-cat="Web" aria-pressed="false">Web</button><button type="button" class="de-filter" data-cat="Email" aria-pressed="false">Email</button>
+          <button type="button" class="de-filter" data-cat="Todos" aria-pressed="true">Todos</button><button type="button" class="de-filter" data-cat="Branding" aria-pressed="false">Branding</button><button type="button" class="de-filter" data-cat="Web" aria-pressed="false">Web</button><button type="button" class="de-filter" data-cat="Apps" aria-pressed="false">Apps</button><button type="button" class="de-filter" data-cat="Publicidad" aria-pressed="false">Publicidad</button><button type="button" class="de-filter" data-cat="Email" aria-pressed="false">Email</button>
         </div>
       </div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
@@ -164,6 +164,106 @@ body.page-template-elementor_canvas :is(.elements-bar,.circle-cursor,.page-prelo
               <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Sitio web y dossier</h3>
               <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Sitio web con el video como protagonista y dossier corporativo para una productora audiovisual de Santiago.</p>
               <a href="/casos/mandala-films/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Web" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-goldenwest-web.webp}}" srcset="{{SRCSET:de-goldenwest-web.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Portada del sitio de Golden West Industries con una faena minera" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Golden West Industries · DISEÑO WEB</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Un sitio a la altura de un referente de la minería.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Tercer rediseño del sitio web de una empresa de soluciones químicas para la minería, con años de trayectoria en Chile.</p>
+              <a href="/casos/golden-west-industries/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Branding" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-solarmym-logo.webp}}" srcset="{{SRCSET:de-solarmym-logo.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Logotipo de Solarmym" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Solarmym · BRANDING + MANUAL DE MARCA</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Energía solar en tus manos, con una marca a la altura.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Branding completo, manual de marca e identidad corporativa para una empresa de energía solar.</p>
+              <a href="/casos/solarmym/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Web" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-bikerstars-web.webp}}" srcset="{{SRCSET:de-bikerstars-web.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Portada de la tienda online de Bikerstars" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Bikerstars · E-COMMERCE</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Una tienda online con la actitud de sus clientes.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Tienda online en WordPress y WooCommerce para una marca de accesorios para motociclistas.</p>
+              <a href="/casos/bikerstars/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Apps|Web" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-parcelers-portada.webp}}" srcset="{{SRCSET:de-parcelers-portada.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Pantallas de la app Parcelers" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Parcelers · APP · UX/UI</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Cotizar, reservar y rastrear envíos, en una sola app.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Diseño UX/UI de una app de logística para cotizar, reservar y rastrear envíos, y conectar tiendas online.</p>
+              <a href="/casos/parcelers/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Web" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-zunino-web.webp}}" srcset="{{SRCSET:de-zunino-web.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Portada del sitio de Rodrigo Zunino, medicina china" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Rodrigo Zunino · DISEÑO WEB</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Medicina china para vivir mejor, ahora también en línea.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Sitio web para un terapeuta de medicina china, con sesiones personalizadas y cursos online.</p>
+              <a href="/casos/rodrigo-zunino/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Branding" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-aravena-cea-azul.webp}}" srcset="{{SRCSET:de-aravena-cea-azul.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Logo de Aravena &amp; Cea sobre azul" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Aravena &amp; Cea · IDENTIDAD CORPORATIVA</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Un monograma que une experiencia y cercanía.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Identidad corporativa completa para un estudio contable de asesorías integrales.</p>
+              <a href="/casos/aravena-cea/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Branding" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-sanzai-caballos.webp}}" srcset="{{SRCSET:de-sanzai-caballos.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Logo de SanZai sobre una foto de caballos en un prado" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">SanZai · LOGOTIPO</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Un logo con el espíritu de los caballos.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Logotipo para una empresa suiza de entrenamiento de caballos y terapias complementarias con caballos.</p>
+              <a href="/casos/sanzai/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Branding" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-mangata-azul.webp}}" srcset="{{SRCSET:de-mangata-azul.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Logo de Mangata Terapias sobre azul noche" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Mangata · LOGOTIPO</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">La luna sobre el agua, convertida en marca.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Logotipo para un espacio de terapias holísticas.</p>
+              <a href="/casos/mangata/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Apps|Web" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-lineapp-portada.webp}}" srcset="{{SRCSET:de-lineapp-portada.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Portada del proyecto Lineapp" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">Lineapp · PROTOTIPO UX/UI</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Una app para que la música llegue a más gente.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Prototipo de app con proceso UX completo: investigación, arquitectura, wireframes, UI e identidad.</p>
+              <a href="/casos/lineapp/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+            </div>
+          </article>
+        
+          <article data-cats="Apps|Web" class="de-card" style="position: relative; overflow: hidden; display: flex; flex-direction: column; border-radius: 24px; background: #F4F4F5">
+            <img loading="lazy" decoding="async" src="{{IMG:de-talleres-prototipo.webp}}" srcset="{{SRCSET:de-talleres-prototipo.webp}}" sizes="(max-width: 640px) 100vw, 50vw" alt="Pantallas de inicio del prototipo de app para talleres" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover">
+            <div style="padding: 26px; display: flex; flex-direction: column; gap: 12px">
+              <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: #52525B">App de talleres online · PROTOTIPO UX/UI</span>
+              <h3 style="margin: 0; font-size: 26px; font-weight: 600; letter-spacing: -0.02em">Gestionar talleres online, sin complicaciones.</h3>
+              <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #52525B">Prototipo de app móvil para gestionar talleres: relatores que publican cursos y alumnos que reservan.</p>
+              <a href="/casos/app-talleres-online/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; color: inherit">Ver caso <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
             </div>
           </article>
         
